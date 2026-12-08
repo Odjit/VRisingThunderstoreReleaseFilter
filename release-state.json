@@ -317,7 +317,7 @@
       "key": "FAiNEL-ShopUI_Client",
       "last_sent": null,
       "newest": 1795029707.296782,
-      "pending": "{\"key\": \"FAiNEL-ShopUI_Client\", \"name\": \"ShopUI_Client\", \"owner\": \"FAiNEL\", \"version\": \"0.1.12\", \"created\": 1795029707.296782, \"website\": \"https://wargm.ru/server/81982\", \"description\": \"CLIENT-ONLY build of ShopUI for V Rising: merchant (NPC trader) panel, trader names above NPCs, 7 colour schemes. Requires the ShopUI server module on the server - the client alone does nothing. Made for the BLOODLUST server.\", \"url\": \"https://thunderstore.io/c/v-rising/p/FAiNEL/ShopUI_Client/\", \"icon\": \"https://ccdn.thunderstore.io/live/repository/icons/FAiNEL-ShopUI_Client-0.1.12.png\", \"downloads\": 367, \"categories\": \"Client, Mods\"}",
+      "pending": "{\"key\": \"FAiNEL-ShopUI_Client\", \"name\": \"ShopUI_Client\", \"owner\": \"FAiNEL\", \"version\": \"0.1.12\", \"created\": 1795029707.296782, \"website\": \"https://wargm.ru/server/81982\", \"description\": \"CLIENT-ONLY build of ShopUI for V Rising: merchant (NPC trader) panel, trader names above NPCs, 7 colour schemes. Requires the ShopUI server module on the server - the client alone does nothing. Made for the BLOODLUST server.\", \"url\": \"https://thunderstore.io/c/v-rising/p/FAiNEL/ShopUI_Client/\", \"icon\": \"https://ccdn.thunderstore.io/live/repository/icons/FAiNEL-ShopUI_Client-0.1.12.png\", \"downloads\": 371, \"categories\": \"Client, Mods\"}",
       "version": "0.1.12"
     },
     {
@@ -450,7 +450,7 @@
       "key": "Jumlearn-DisableEffect",
       "last_sent": null,
       "newest": 1796308779.692321,
-      "pending": "{\"key\": \"Jumlearn-DisableEffect\", \"name\": \"DisableEffect\", \"owner\": \"Jumlearn\", \"version\": \"1.1.0\", \"created\": 1796308779.692321, \"website\": \"https://github.com/andrewhtoo/Disable-Effect.git\", \"description\": \"Removes a desire skill effect so it will not clutter your screen only Projectile skills,Barriers,Shields  will stay visible\", \"url\": \"https://thunderstore.io/c/v-rising/p/Jumlearn/DisableEffect/\", \"icon\": \"https://ccdn.thunderstore.io/live/repository/icons/Jumlearn-DisableEffect-1.1.0.png\", \"downloads\": 60, \"categories\": \"Client, Mods\"}",
+      "pending": "{\"key\": \"Jumlearn-DisableEffect\", \"name\": \"DisableEffect\", \"owner\": \"Jumlearn\", \"version\": \"1.1.0\", \"created\": 1796308779.692321, \"website\": \"https://github.com/andrewhtoo/Disable-Effect.git\", \"description\": \"Removes a desire skill effect so it will not clutter your screen only Projectile skills,Barriers,Shields  will stay visible\", \"url\": \"https://thunderstore.io/c/v-rising/p/Jumlearn/DisableEffect/\", \"icon\": \"https://ccdn.thunderstore.io/live/repository/icons/Jumlearn-DisableEffect-1.1.0.png\", \"downloads\": 61, \"categories\": \"Client, Mods\"}",
       "version": "1.1.0"
     },
     {
@@ -569,7 +569,7 @@
       "key": "Loto-Grimoire",
       "last_sent": null,
       "newest": 1794073297.027175,
-      "pending": "{\"key\": \"Loto-Grimoire\", \"name\": \"Grimoire\", \"owner\": \"Loto\", \"version\": \"2.42.185\", \"created\": 1794073297.027175, \"website\": \"\", \"description\": \"Client-side interface for Reliquary, Voidfall, and PerkShop on compatible V Rising servers.\", \"url\": \"https://thunderstore.io/c/v-rising/p/Loto/Grimoire/\", \"icon\": \"https://ccdn.thunderstore.io/live/repository/icons/Loto-Grimoire-2.42.185.png\", \"downloads\": 5841, \"categories\": \"Oakveil Update\"}",
+      "pending": "{\"key\": \"Loto-Grimoire\", \"name\": \"Grimoire\", \"owner\": \"Loto\", \"version\": \"2.42.185\", \"created\": 1794073297.027175, \"website\": \"\", \"description\": \"Client-side interface for Reliquary, Voidfall, and PerkShop on compatible V Rising servers.\", \"url\": \"https://thunderstore.io/c/v-rising/p/Loto/Grimoire/\", \"icon\": \"https://ccdn.thunderstore.io/live/repository/icons/Loto-Grimoire-2.42.185.png\", \"downloads\": 5843, \"categories\": \"Oakveil Update\"}",
       "version": "2.42.185"
     },
     {
@@ -1234,7 +1234,7 @@
       "key": "Victor212-VRISING_VIVA",
       "last_sent": null,
       "newest": 1795902873.169938,
-      "pending": "{\"key\": \"Victor212-VRISING_VIVA\", \"name\": \"VRISING_VIVA\", \"owner\": \"Victor212\", \"version\": \"0.10.98\", \"created\": 1795902873.169938, \"website\": \"\", \"description\": \"Cliente do servidor VRISING VIVA. Exibe os efeitos das dungeons, os avisos de combate e o painel de habilidades.\", \"url\": \"https://thunderstore.io/c/v-rising/p/Victor212/VRISING_VIVA/\", \"icon\": \"https://ccdn.thunderstore.io/live/repository/icons/Victor212-VRISING_VIVA-0.10.98.png\", \"downloads\": 31, \"categories\": \"Server, Client, Mods\"}",
+      "pending": "{\"key\": \"Victor212-VRISING_VIVA\", \"name\": \"VRISING_VIVA\", \"owner\": \"Victor212\", \"version\": \"0.10.98\", \"created\": 1795902873.169938, \"website\": \"\", \"description\": \"Cliente do servidor VRISING VIVA. Exibe os efeitos das dungeons, os avisos de combate e o painel de habilidades.\", \"url\": \"https://thunderstore.io/c/v-rising/p/Victor212/VRISING_VIVA/\", \"icon\": \"https://ccdn.thunderstore.io/live/repository/icons/Victor212-VRISING_VIVA-0.10.98.png\", \"downloads\": 32, \"categories\": \"Server, Client, Mods\"}",
       "version": "0.10.98"
     },
     {
@@ -1430,7 +1430,7 @@
       "key": "ebkr-r2modman",
       "last_sent": null,
       "newest": 1793235215.419665,
-      "pending": "{\"key\": \"ebkr-r2modman\", \"name\": \"r2modman\", \"owner\": \"ebkr\", \"version\": \"3.2.21\", \"created\": 1793235215.419665, \"website\": \"https://github.com/ebkr/r2modmanPlus\", \"description\": \"A simple and easy to use mod manager for many games using Thunderstore\", \"url\": \"https://thunderstore.io/c/v-rising/p/ebkr/r2modman/\", \"icon\": \"https://ccdn.thunderstore.io/live/repository/icons/ebkr-r2modman-3.2.21.png\", \"downloads\": 10937653, \"categories\": \"Gloomrot Update, 1.0 Update\"}",
+      "pending": "{\"key\": \"ebkr-r2modman\", \"name\": \"r2modman\", \"owner\": \"ebkr\", \"version\": \"3.2.21\", \"created\": 1793235215.419665, \"website\": \"https://github.com/ebkr/r2modmanPlus\", \"description\": \"A simple and easy to use mod manager for many games using Thunderstore\", \"url\": \"https://thunderstore.io/c/v-rising/p/ebkr/r2modman/\", \"icon\": \"https://ccdn.thunderstore.io/live/repository/icons/ebkr-r2modman-3.2.21.png\", \"downloads\": 10937828, \"categories\": \"Gloomrot Update, 1.0 Update\"}",
       "version": "3.2.21"
     },
     {
@@ -1500,7 +1500,7 @@
       "key": "iShamTeam-CommandBinds",
       "last_sent": null,
       "newest": 1793199149.280861,
-      "pending": "{\"key\": \"iShamTeam-CommandBinds\", \"name\": \"CommandBinds\", \"owner\": \"iShamTeam\", \"version\": \"1.0.1\", \"created\": 1793199149.280861, \"website\": \"\", \"description\": \"Macros for chat commands: up to 6 commands per macro, run from a key combo, an on-screen button or the macro menu. Client only.\", \"url\": \"https://thunderstore.io/c/v-rising/p/iShamTeam/CommandBinds/\", \"icon\": \"https://ccdn.thunderstore.io/live/repository/icons/iShamTeam-CommandBinds-1.0.1.png\", \"downloads\": 248, \"categories\": \"Tools, Oakveil Update, Client, Mods\"}",
+      "pending": "{\"key\": \"iShamTeam-CommandBinds\", \"name\": \"CommandBinds\", \"owner\": \"iShamTeam\", \"version\": \"1.0.1\", \"created\": 1793199149.280861, \"website\": \"\", \"description\": \"Macros for chat commands: up to 6 commands per macro, run from a key combo, an on-screen button or the macro menu. Client only.\", \"url\": \"https://thunderstore.io/c/v-rising/p/iShamTeam/CommandBinds/\", \"icon\": \"https://ccdn.thunderstore.io/live/repository/icons/iShamTeam-CommandBinds-1.0.1.png\", \"downloads\": 250, \"categories\": \"Tools, Oakveil Update, Client, Mods\"}",
       "version": "1.0.1"
     },
     {
@@ -1780,7 +1780,7 @@
       "key": "skytech6-AutoBrazier",
       "last_sent": null,
       "newest": 1794089495.752656,
-      "pending": "{\"key\": \"skytech6-AutoBrazier\", \"name\": \"AutoBrazier\", \"owner\": \"skytech6\", \"version\": \"2.0.2\", \"created\": 1794089495.752656, \"website\": \"https://discord.gg/xzd5U5cNyD\", \"description\": \"Customize the functionality of the brazier\", \"url\": \"https://thunderstore.io/c/v-rising/p/skytech6/AutoBrazier/\", \"icon\": \"https://ccdn.thunderstore.io/live/repository/icons/skytech6-AutoBrazier-2.0.2.png\", \"downloads\": 16543, \"categories\": \"1.0 Update, Server, Oakveil Update, Mods\"}",
+      "pending": "{\"key\": \"skytech6-AutoBrazier\", \"name\": \"AutoBrazier\", \"owner\": \"skytech6\", \"version\": \"2.0.2\", \"created\": 1794089495.752656, \"website\": \"https://discord.gg/xzd5U5cNyD\", \"description\": \"Customize the functionality of the brazier\", \"url\": \"https://thunderstore.io/c/v-rising/p/skytech6/AutoBrazier/\", \"icon\": \"https://ccdn.thunderstore.io/live/repository/icons/skytech6-AutoBrazier-2.0.2.png\", \"downloads\": 16544, \"categories\": \"1.0 Update, Server, Oakveil Update, Mods\"}",
       "version": "2.0.2"
     },
     {
@@ -1864,7 +1864,7 @@
       "key": "skytech6-CrimsonJanitor",
       "last_sent": null,
       "newest": 1794340532.346154,
-      "pending": "{\"key\": \"skytech6-CrimsonJanitor\", \"name\": \"CrimsonJanitor\", \"owner\": \"skytech6\", \"version\": \"0.1.0\", \"created\": 1794340532.346154, \"website\": \"https://github.com/CrimsonMods/CrimsonJanitor\", \"description\": \"Clean up destroyed castles and optionally block looting during decay.\", \"url\": \"https://thunderstore.io/c/v-rising/p/skytech6/CrimsonJanitor/\", \"icon\": \"https://ccdn.thunderstore.io/live/repository/icons/skytech6-CrimsonJanitor-0.1.0.png\", \"downloads\": 114, \"categories\": \"Server, Oakveil Update, Mods\"}",
+      "pending": "{\"key\": \"skytech6-CrimsonJanitor\", \"name\": \"CrimsonJanitor\", \"owner\": \"skytech6\", \"version\": \"0.1.0\", \"created\": 1794340532.346154, \"website\": \"https://github.com/CrimsonMods/CrimsonJanitor\", \"description\": \"Clean up destroyed castles and optionally block looting during decay.\", \"url\": \"https://thunderstore.io/c/v-rising/p/skytech6/CrimsonJanitor/\", \"icon\": \"https://ccdn.thunderstore.io/live/repository/icons/skytech6-CrimsonJanitor-0.1.0.png\", \"downloads\": 115, \"categories\": \"Server, Oakveil Update, Mods\"}",
       "version": "0.1.0"
     },
     {
@@ -1927,7 +1927,7 @@
       "key": "skytech6-CrimsonStyle",
       "last_sent": null,
       "newest": 1794587687.888547,
-      "pending": "{\"key\": \"skytech6-CrimsonStyle\", \"name\": \"CrimsonStyle\", \"owner\": \"skytech6\", \"version\": \"0.1.5\", \"created\": 1794587687.888547, \"website\": \"https://github.com/CrimsonMods/CrimsonStyle\", \"description\": \"Give players cosmetic auras unlocked by items or available to everyone.\", \"url\": \"https://thunderstore.io/c/v-rising/p/skytech6/CrimsonStyle/\", \"icon\": \"https://ccdn.thunderstore.io/live/repository/icons/skytech6-CrimsonStyle-0.1.5.png\", \"downloads\": 136, \"categories\": \"Server, Oakveil Update, Mods\"}",
+      "pending": "{\"key\": \"skytech6-CrimsonStyle\", \"name\": \"CrimsonStyle\", \"owner\": \"skytech6\", \"version\": \"0.1.5\", \"created\": 1794587687.888547, \"website\": \"https://github.com/CrimsonMods/CrimsonStyle\", \"description\": \"Give players cosmetic auras unlocked by items or available to everyone.\", \"url\": \"https://thunderstore.io/c/v-rising/p/skytech6/CrimsonStyle/\", \"icon\": \"https://ccdn.thunderstore.io/live/repository/icons/skytech6-CrimsonStyle-0.1.5.png\", \"downloads\": 137, \"categories\": \"Server, Oakveil Update, Mods\"}",
       "version": "0.1.5"
     },
     {
@@ -1941,7 +1941,7 @@
       "key": "skytech6-Intro_Skip",
       "last_sent": null,
       "newest": 1794088991.385013,
-      "pending": "{\"key\": \"skytech6-Intro_Skip\", \"name\": \"Intro_Skip\", \"owner\": \"skytech6\", \"version\": \"2.0.1\", \"created\": 1794088991.385013, \"website\": \"https://discord.gg/xzd5U5cNyD\", \"description\": \"Skip the intro video straight to main menu\", \"url\": \"https://thunderstore.io/c/v-rising/p/skytech6/Intro_Skip/\", \"icon\": \"https://ccdn.thunderstore.io/live/repository/icons/skytech6-Intro_Skip-2.0.1.png\", \"downloads\": 3261, \"categories\": \"Server, Oakveil Update, Client, Mods\"}",
+      "pending": "{\"key\": \"skytech6-Intro_Skip\", \"name\": \"Intro_Skip\", \"owner\": \"skytech6\", \"version\": \"2.0.1\", \"created\": 1794088991.385013, \"website\": \"https://discord.gg/xzd5U5cNyD\", \"description\": \"Skip the intro video straight to main menu\", \"url\": \"https://thunderstore.io/c/v-rising/p/skytech6/Intro_Skip/\", \"icon\": \"https://ccdn.thunderstore.io/live/repository/icons/skytech6-Intro_Skip-2.0.1.png\", \"downloads\": 3262, \"categories\": \"Server, Oakveil Update, Client, Mods\"}",
       "version": "2.0.1"
     },
     {
@@ -2004,21 +2004,21 @@
       "key": "zeeCameLsnake-ConVicted",
       "last_sent": null,
       "newest": 1795838203.880147,
-      "pending": "{\"key\": \"zeeCameLsnake-ConVicted\", \"name\": \"ConVicted\", \"owner\": \"zeeCameLsnake\", \"version\": \"1.1.1\", \"created\": 1795838203.880147, \"website\": \"https://www.nexusmods.com/vrising/mods/60\", \"description\": \"Keep your minions (and even fire, if enabled) from killing the targets you pick, keep the floating health bars in Blood Hunger, dim or switch off its red screen, and see when a unit can be subdued and who can't become a servant!\", \"url\": \"https://thunderstore.io/c/v-rising/p/zeeCameLsnake/ConVicted/\", \"icon\": \"https://ccdn.thunderstore.io/live/repository/icons/zeeCameLsnake-ConVicted-1.1.1.png\", \"downloads\": 207, \"categories\": \"Server, Oakveil Update, Client, Mods\"}",
+      "pending": "{\"key\": \"zeeCameLsnake-ConVicted\", \"name\": \"ConVicted\", \"owner\": \"zeeCameLsnake\", \"version\": \"1.1.1\", \"created\": 1795838203.880147, \"website\": \"https://www.nexusmods.com/vrising/mods/60\", \"description\": \"Keep your minions (and even fire, if enabled) from killing the targets you pick, keep the floating health bars in Blood Hunger, dim or switch off its red screen, and see when a unit can be subdued and who can't become a servant!\", \"url\": \"https://thunderstore.io/c/v-rising/p/zeeCameLsnake/ConVicted/\", \"icon\": \"https://ccdn.thunderstore.io/live/repository/icons/zeeCameLsnake-ConVicted-1.1.1.png\", \"downloads\": 209, \"categories\": \"Server, Oakveil Update, Client, Mods\"}",
       "version": "1.1.1"
     },
     {
       "key": "zeeCameLsnake-Horse_Appraiser",
       "last_sent": null,
       "newest": 1793661918.33326,
-      "pending": "{\"key\": \"zeeCameLsnake-Horse_Appraiser\", \"name\": \"Horse_Appraiser\", \"owner\": \"zeeCameLsnake\", \"version\": \"1.0.0\", \"created\": 1793661918.33326, \"website\": \"https://www.nexusmods.com/vrising/mods/52\", \"description\": \"Which horse should you steal? Decide in seconds: percent of max per stat, color-coded weak/average/strong rolls and a weighted 0-10 rating, right in the horse window.\", \"url\": \"https://thunderstore.io/c/v-rising/p/zeeCameLsnake/Horse_Appraiser/\", \"icon\": \"https://ccdn.thunderstore.io/live/repository/icons/zeeCameLsnake-Horse_Appraiser-1.0.0.png\", \"downloads\": 281, \"categories\": \"1.0 Update, Oakveil Update, Client, Mods\"}",
+      "pending": "{\"key\": \"zeeCameLsnake-Horse_Appraiser\", \"name\": \"Horse_Appraiser\", \"owner\": \"zeeCameLsnake\", \"version\": \"1.0.0\", \"created\": 1793661918.33326, \"website\": \"https://www.nexusmods.com/vrising/mods/52\", \"description\": \"Which horse should you steal? Decide in seconds: percent of max per stat, color-coded weak/average/strong rolls and a weighted 0-10 rating, right in the horse window.\", \"url\": \"https://thunderstore.io/c/v-rising/p/zeeCameLsnake/Horse_Appraiser/\", \"icon\": \"https://ccdn.thunderstore.io/live/repository/icons/zeeCameLsnake-Horse_Appraiser-1.0.0.png\", \"downloads\": 282, \"categories\": \"1.0 Update, Oakveil Update, Client, Mods\"}",
       "version": "1.0.0"
     },
     {
       "key": "zeeCameLsnake-PinVentory",
       "last_sent": null,
       "newest": 1794326923.177713,
-      "pending": "{\"key\": \"zeeCameLsnake-PinVentory\", \"name\": \"PinVentory\", \"owner\": \"zeeCameLsnake\", \"version\": \"1.0.0\", \"created\": 1794326923.177713, \"website\": \"https://www.nexusmods.com/vrising/mods/58\", \"description\": \"Keep every item where you want it: pin items to inventory slots, and Sort, Quick Send, KindredLogistics and picking up your death bag keep them there. Ghost icons show what belongs where.\", \"url\": \"https://thunderstore.io/c/v-rising/p/zeeCameLsnake/PinVentory/\", \"icon\": \"https://ccdn.thunderstore.io/live/repository/icons/zeeCameLsnake-PinVentory-1.0.0.png\", \"downloads\": 211, \"categories\": \"Server, Oakveil Update, Client, Mods\"}",
+      "pending": "{\"key\": \"zeeCameLsnake-PinVentory\", \"name\": \"PinVentory\", \"owner\": \"zeeCameLsnake\", \"version\": \"1.0.0\", \"created\": 1794326923.177713, \"website\": \"https://www.nexusmods.com/vrising/mods/58\", \"description\": \"Keep every item where you want it: pin items to inventory slots, and Sort, Quick Send, KindredLogistics and picking up your death bag keep them there. Ghost icons show what belongs where.\", \"url\": \"https://thunderstore.io/c/v-rising/p/zeeCameLsnake/PinVentory/\", \"icon\": \"https://ccdn.thunderstore.io/live/repository/icons/zeeCameLsnake-PinVentory-1.0.0.png\", \"downloads\": 212, \"categories\": \"Server, Oakveil Update, Client, Mods\"}",
       "version": "1.0.0"
     },
     {
