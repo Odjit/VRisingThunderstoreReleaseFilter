@@ -72,7 +72,7 @@
       "key": "BLOODLUST-WeaponsOnBLOODLUST",
       "last_sent": null,
       "newest": 1795023771.448411,
-      "pending": "{\"key\": \"BLOODLUST-WeaponsOnBLOODLUST\", \"name\": \"WeaponsOnBLOODLUST\", \"owner\": \"BLOODLUST\", \"version\": \"1.1.0\", \"created\": 1795023771.448411, \"website\": \"https://wargm.ru/server/81982\", \"description\": \"Client-side renamer for the BLOODLUST server: red custom RU/EN weapon names in tooltip, inventory, crafting, shop and Eclipse UI, plus a custom description line.\", \"url\": \"https://thunderstore.io/c/v-rising/p/BLOODLUST/WeaponsOnBLOODLUST/\", \"icon\": \"https://ccdn.thunderstore.io/live/repository/icons/BLOODLUST-WeaponsOnBLOODLUST-1.1.0.png\", \"downloads\": 78, \"categories\": \"Client\"}",
+      "pending": "{\"key\": \"BLOODLUST-WeaponsOnBLOODLUST\", \"name\": \"WeaponsOnBLOODLUST\", \"owner\": \"BLOODLUST\", \"version\": \"1.1.0\", \"created\": 1795023771.448411, \"website\": \"https://wargm.ru/server/81982\", \"description\": \"Client-side renamer for the BLOODLUST server: red custom RU/EN weapon names in tooltip, inventory, crafting, shop and Eclipse UI, plus a custom description line.\", \"url\": \"https://thunderstore.io/c/v-rising/p/BLOODLUST/WeaponsOnBLOODLUST/\", \"icon\": \"https://ccdn.thunderstore.io/live/repository/icons/BLOODLUST-WeaponsOnBLOODLUST-1.1.0.png\", \"downloads\": 79, \"categories\": \"Client\"}",
       "version": "1.1.0"
     },
     {
@@ -324,7 +324,7 @@
       "key": "FAiNEL-faitp",
       "last_sent": null,
       "newest": 1796462686.72851,
-      "pending": "{\"key\": \"FAiNEL-faitp\", \"name\": \"faitp\", \"owner\": \"FAiNEL\", \"version\": \"1.2.4\", \"created\": 1796462686.72851, \"website\": \"https://wargm.ru/server/81982\", \"description\": \"Client-side teleport panel for V Rising: teleport request popup, online players roster, private/public teleport points with create/delete, castle picker for the Dusk Caller, admin tab (public point create/delete and per-player limit), ru/en interface.\", \"url\": \"https://thunderstore.io/c/v-rising/p/FAiNEL/faitp/\", \"icon\": \"https://ccdn.thunderstore.io/live/repository/icons/FAiNEL-faitp-1.2.4.png\", \"downloads\": 808, \"categories\": \"Mods, Client\"}",
+      "pending": "{\"key\": \"FAiNEL-faitp\", \"name\": \"faitp\", \"owner\": \"FAiNEL\", \"version\": \"1.2.4\", \"created\": 1796462686.72851, \"website\": \"https://wargm.ru/server/81982\", \"description\": \"Client-side teleport panel for V Rising: teleport request popup, online players roster, private/public teleport points with create/delete, castle picker for the Dusk Caller, admin tab (public point create/delete and per-player limit), ru/en interface.\", \"url\": \"https://thunderstore.io/c/v-rising/p/FAiNEL/faitp/\", \"icon\": \"https://ccdn.thunderstore.io/live/repository/icons/FAiNEL-faitp-1.2.4.png\", \"downloads\": 810, \"categories\": \"Mods, Client\"}",
       "version": "1.2.4"
     },
     {
@@ -1430,7 +1430,7 @@
       "key": "ebkr-r2modman",
       "last_sent": null,
       "newest": 1793235215.419665,
-      "pending": "{\"key\": \"ebkr-r2modman\", \"name\": \"r2modman\", \"owner\": \"ebkr\", \"version\": \"3.2.21\", \"created\": 1793235215.419665, \"website\": \"https://github.com/ebkr/r2modmanPlus\", \"description\": \"A simple and easy to use mod manager for many games using Thunderstore\", \"url\": \"https://thunderstore.io/c/v-rising/p/ebkr/r2modman/\", \"icon\": \"https://ccdn.thunderstore.io/live/repository/icons/ebkr-r2modman-3.2.21.png\", \"downloads\": 10943302, \"categories\": \"1.0 Update, Gloomrot Update\"}",
+      "pending": "{\"key\": \"ebkr-r2modman\", \"name\": \"r2modman\", \"owner\": \"ebkr\", \"version\": \"3.2.21\", \"created\": 1793235215.419665, \"website\": \"https://github.com/ebkr/r2modmanPlus\", \"description\": \"A simple and easy to use mod manager for many games using Thunderstore\", \"url\": \"https://thunderstore.io/c/v-rising/p/ebkr/r2modman/\", \"icon\": \"https://ccdn.thunderstore.io/live/repository/icons/ebkr-r2modman-3.2.21.png\", \"downloads\": 10943432, \"categories\": \"1.0 Update, Gloomrot Update\"}",
       "version": "3.2.21"
     },
     {
@@ -1542,14 +1542,14 @@
       "key": "itamjura-Armory",
       "last_sent": null,
       "newest": 1796639508.36302,
-      "pending": "{\"key\": \"itamjura-Armory\", \"name\": \"Armory\", \"owner\": \"itamjura\", \"version\": \"0.2.1\", \"created\": 1796639508.36302, \"website\": \"https://gitlab.com/vrisingmods/armory\", \"description\": \"Framework for custom V Rising weapons and armor with their own 3D models, icons, names, stats and recipes. Content comes as data packs (JSON + asset bundle). Install on server and every client.\", \"url\": \"https://thunderstore.io/c/v-rising/p/itamjura/Armory/\", \"icon\": \"https://ccdn.thunderstore.io/live/repository/icons/itamjura-Armory-0.2.1.png\", \"downloads\": 47, \"categories\": \"Mods, Server, Tools, Gloomrot Update, Oakveil Update, Client, 1.0 Update\"}",
+      "pending": "{\"key\": \"itamjura-Armory\", \"name\": \"Armory\", \"owner\": \"itamjura\", \"version\": \"0.2.1\", \"created\": 1796639508.36302, \"website\": \"https://gitlab.com/vrisingmods/armory\", \"description\": \"Framework for custom V Rising weapons and armor with their own 3D models, icons, names, stats and recipes. Content comes as data packs (JSON + asset bundle). Install on server and every client.\", \"url\": \"https://thunderstore.io/c/v-rising/p/itamjura/Armory/\", \"icon\": \"https://ccdn.thunderstore.io/live/repository/icons/itamjura-Armory-0.2.1.png\", \"downloads\": 48, \"categories\": \"Mods, Server, Tools, Gloomrot Update, Oakveil Update, Client, 1.0 Update\"}",
       "version": "0.2.1"
     },
     {
       "key": "itamjura-CrimsonArsenal",
       "last_sent": null,
       "newest": 1796639443.929472,
-      "pending": "{\"key\": \"itamjura-CrimsonArsenal\", \"name\": \"CrimsonArsenal\", \"owner\": \"itamjura\", \"version\": \"0.1.0\", \"created\": 1796639443.929472, \"website\": \"https://gitlab.com/vrisingmods/armory.crimsonarsenal\", \"description\": \"Eight new weapons for V Rising, one per melee type, with their own models, icons and names. Craftable at the Anvil. A content pack for the Armory framework, install on server and every client.\", \"url\": \"https://thunderstore.io/c/v-rising/p/itamjura/CrimsonArsenal/\", \"icon\": \"https://ccdn.thunderstore.io/live/repository/icons/itamjura-CrimsonArsenal-0.1.0.png\", \"downloads\": 35, \"categories\": \"Mods, Server, Gloomrot Update, Oakveil Update, Client, 1.0 Update\"}",
+      "pending": "{\"key\": \"itamjura-CrimsonArsenal\", \"name\": \"CrimsonArsenal\", \"owner\": \"itamjura\", \"version\": \"0.1.0\", \"created\": 1796639443.929472, \"website\": \"https://gitlab.com/vrisingmods/armory.crimsonarsenal\", \"description\": \"Eight new weapons for V Rising, one per melee type, with their own models, icons and names. Craftable at the Anvil. A content pack for the Armory framework, install on server and every client.\", \"url\": \"https://thunderstore.io/c/v-rising/p/itamjura/CrimsonArsenal/\", \"icon\": \"https://ccdn.thunderstore.io/live/repository/icons/itamjura-CrimsonArsenal-0.1.0.png\", \"downloads\": 37, \"categories\": \"Mods, Server, Gloomrot Update, Oakveil Update, Client, 1.0 Update\"}",
       "version": "0.1.0"
     },
     {
@@ -1780,7 +1780,7 @@
       "key": "skytech6-AutoBrazier",
       "last_sent": null,
       "newest": 1794089495.752656,
-      "pending": "{\"key\": \"skytech6-AutoBrazier\", \"name\": \"AutoBrazier\", \"owner\": \"skytech6\", \"version\": \"2.0.2\", \"created\": 1794089495.752656, \"website\": \"https://discord.gg/xzd5U5cNyD\", \"description\": \"Customize the functionality of the brazier\", \"url\": \"https://thunderstore.io/c/v-rising/p/skytech6/AutoBrazier/\", \"icon\": \"https://ccdn.thunderstore.io/live/repository/icons/skytech6-AutoBrazier-2.0.2.png\", \"downloads\": 16552, \"categories\": \"Oakveil Update, Server, Mods, 1.0 Update\"}",
+      "pending": "{\"key\": \"skytech6-AutoBrazier\", \"name\": \"AutoBrazier\", \"owner\": \"skytech6\", \"version\": \"2.0.2\", \"created\": 1794089495.752656, \"website\": \"https://discord.gg/xzd5U5cNyD\", \"description\": \"Customize the functionality of the brazier\", \"url\": \"https://thunderstore.io/c/v-rising/p/skytech6/AutoBrazier/\", \"icon\": \"https://ccdn.thunderstore.io/live/repository/icons/skytech6-AutoBrazier-2.0.2.png\", \"downloads\": 16553, \"categories\": \"Oakveil Update, Server, Mods, 1.0 Update\"}",
       "version": "2.0.2"
     },
     {
@@ -1892,7 +1892,7 @@
       "key": "skytech6-CrimsonMoon",
       "last_sent": null,
       "newest": 1794091874.911258,
-      "pending": "{\"key\": \"skytech6-CrimsonMoon\", \"name\": \"CrimsonMoon\", \"owner\": \"skytech6\", \"version\": \"1.0.4\", \"created\": 1794091874.911258, \"website\": \"https://discord.gg/xzd5U5cNyD\", \"description\": \"A sacrificial alter to praise the moon! Honor it in return for a blood moon!\", \"url\": \"https://thunderstore.io/c/v-rising/p/skytech6/CrimsonMoon/\", \"icon\": \"https://ccdn.thunderstore.io/live/repository/icons/skytech6-CrimsonMoon-1.0.4.png\", \"downloads\": 6427, \"categories\": \"Oakveil Update, Server, Mods, 1.0 Update\"}",
+      "pending": "{\"key\": \"skytech6-CrimsonMoon\", \"name\": \"CrimsonMoon\", \"owner\": \"skytech6\", \"version\": \"1.0.4\", \"created\": 1794091874.911258, \"website\": \"https://discord.gg/xzd5U5cNyD\", \"description\": \"A sacrificial alter to praise the moon! Honor it in return for a blood moon!\", \"url\": \"https://thunderstore.io/c/v-rising/p/skytech6/CrimsonMoon/\", \"icon\": \"https://ccdn.thunderstore.io/live/repository/icons/skytech6-CrimsonMoon-1.0.4.png\", \"downloads\": 6428, \"categories\": \"Oakveil Update, Server, Mods, 1.0 Update\"}",
       "version": "1.0.4"
     },
     {
