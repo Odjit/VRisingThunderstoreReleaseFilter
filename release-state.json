@@ -303,7 +303,7 @@
       "key": "FAiNEL-Eclipse_by_FAiNEL",
       "last_sent": null,
       "newest": 1796466582.445604,
-      "pending": "{\"key\": \"FAiNEL-Eclipse_by_FAiNEL\", \"name\": \"Eclipse_by_FAiNEL\", \"owner\": \"FAiNEL\", \"version\": \"1.3.3\", \"created\": 1796466582.445604, \"website\": \"https://thunderstore.io/c/v-rising/p/FAiNEL/Eclipse_by_FAiNEL/\", \"description\": \"QoL UI fixes for EclipsePlus (EclipsePlus by Dinasor included, pre-patched for 1.3.9): Stat Bonuses icons, x1.5 synergy markers, tab glow, 4/4 slots, one-click prestige buttons, 28-type leaderboard, Russian UI.\", \"url\": \"https://thunderstore.io/c/v-rising/p/FAiNEL/Eclipse_by_FAiNEL/\", \"icon\": \"https://ccdn.thunderstore.io/live/repository/icons/FAiNEL-Eclipse_by_FAiNEL-1.3.3.png\", \"downloads\": 519, \"categories\": \"Mods, Client\"}",
+      "pending": "{\"key\": \"FAiNEL-Eclipse_by_FAiNEL\", \"name\": \"Eclipse_by_FAiNEL\", \"owner\": \"FAiNEL\", \"version\": \"1.3.3\", \"created\": 1796466582.445604, \"website\": \"https://thunderstore.io/c/v-rising/p/FAiNEL/Eclipse_by_FAiNEL/\", \"description\": \"QoL UI fixes for EclipsePlus (EclipsePlus by Dinasor included, pre-patched for 1.3.9): Stat Bonuses icons, x1.5 synergy markers, tab glow, 4/4 slots, one-click prestige buttons, 28-type leaderboard, Russian UI.\", \"url\": \"https://thunderstore.io/c/v-rising/p/FAiNEL/Eclipse_by_FAiNEL/\", \"icon\": \"https://ccdn.thunderstore.io/live/repository/icons/FAiNEL-Eclipse_by_FAiNEL-1.3.3.png\", \"downloads\": 520, \"categories\": \"Mods, Client\"}",
       "version": "1.3.3"
     },
     {
@@ -1024,7 +1024,7 @@
       "key": "Tomato144-PVESieges",
       "last_sent": null,
       "newest": 1793804265.00728,
-      "pending": "{\"key\": \"Tomato144-PVESieges\", \"name\": \"PVESieges\", \"owner\": \"Tomato144\", \"version\": \"1.0.363\", \"created\": 1793804265.00728, \"website\": \"\", \"description\": \"PvE castle sieges: bandits, militia, the Legion and more raid your castle in waves. Sappers bomb your gates, Raid Captains lead the charge, V Blood kills bring revenge raids. Win for loot.\", \"url\": \"https://thunderstore.io/c/v-rising/p/Tomato144/PVESieges/\", \"icon\": \"https://ccdn.thunderstore.io/live/repository/icons/Tomato144-PVESieges-1.0.363.png\", \"downloads\": 2006, \"categories\": \"Server, Mods\"}",
+      "pending": "{\"key\": \"Tomato144-PVESieges\", \"name\": \"PVESieges\", \"owner\": \"Tomato144\", \"version\": \"1.0.363\", \"created\": 1793804265.00728, \"website\": \"\", \"description\": \"PvE castle sieges: bandits, militia, the Legion and more raid your castle in waves. Sappers bomb your gates, Raid Captains lead the charge, V Blood kills bring revenge raids. Win for loot.\", \"url\": \"https://thunderstore.io/c/v-rising/p/Tomato144/PVESieges/\", \"icon\": \"https://ccdn.thunderstore.io/live/repository/icons/Tomato144-PVESieges-1.0.363.png\", \"downloads\": 2007, \"categories\": \"Server, Mods\"}",
       "version": "1.0.363"
     },
     {
@@ -1430,7 +1430,7 @@
       "key": "ebkr-r2modman",
       "last_sent": null,
       "newest": 1793235215.419665,
-      "pending": "{\"key\": \"ebkr-r2modman\", \"name\": \"r2modman\", \"owner\": \"ebkr\", \"version\": \"3.2.21\", \"created\": 1793235215.419665, \"website\": \"https://github.com/ebkr/r2modmanPlus\", \"description\": \"A simple and easy to use mod manager for many games using Thunderstore\", \"url\": \"https://thunderstore.io/c/v-rising/p/ebkr/r2modman/\", \"icon\": \"https://ccdn.thunderstore.io/live/repository/icons/ebkr-r2modman-3.2.21.png\", \"downloads\": 10953572, \"categories\": \"1.0 Update, Gloomrot Update\"}",
+      "pending": "{\"key\": \"ebkr-r2modman\", \"name\": \"r2modman\", \"owner\": \"ebkr\", \"version\": \"3.2.21\", \"created\": 1793235215.419665, \"website\": \"https://github.com/ebkr/r2modmanPlus\", \"description\": \"A simple and easy to use mod manager for many games using Thunderstore\", \"url\": \"https://thunderstore.io/c/v-rising/p/ebkr/r2modman/\", \"icon\": \"https://ccdn.thunderstore.io/live/repository/icons/ebkr-r2modman-3.2.21.png\", \"downloads\": 10953776, \"categories\": \"1.0 Update, Gloomrot Update\"}",
       "version": "3.2.21"
     },
     {
@@ -1542,14 +1542,14 @@
       "key": "itamjura-Armory",
       "last_sent": null,
       "newest": 1796639508.36302,
-      "pending": "{\"key\": \"itamjura-Armory\", \"name\": \"Armory\", \"owner\": \"itamjura\", \"version\": \"0.2.1\", \"created\": 1796639508.36302, \"website\": \"https://gitlab.com/vrisingmods/armory\", \"description\": \"Framework for custom V Rising weapons and armor with their own 3D models, icons, names, stats and recipes. Content comes as data packs (JSON + asset bundle). Install on server and every client.\", \"url\": \"https://thunderstore.io/c/v-rising/p/itamjura/Armory/\", \"icon\": \"https://ccdn.thunderstore.io/live/repository/icons/itamjura-Armory-0.2.1.png\", \"downloads\": 75, \"categories\": \"Mods, Server, Tools, Gloomrot Update, Oakveil Update, Client, 1.0 Update\"}",
+      "pending": "{\"key\": \"itamjura-Armory\", \"name\": \"Armory\", \"owner\": \"itamjura\", \"version\": \"0.2.1\", \"created\": 1796639508.36302, \"website\": \"https://gitlab.com/vrisingmods/armory\", \"description\": \"Framework for custom V Rising weapons and armor with their own 3D models, icons, names, stats and recipes. Content comes as data packs (JSON + asset bundle). Install on server and every client.\", \"url\": \"https://thunderstore.io/c/v-rising/p/itamjura/Armory/\", \"icon\": \"https://ccdn.thunderstore.io/live/repository/icons/itamjura-Armory-0.2.1.png\", \"downloads\": 76, \"categories\": \"Mods, Server, Tools, Gloomrot Update, Oakveil Update, Client, 1.0 Update\"}",
       "version": "0.2.1"
     },
     {
       "key": "itamjura-CrimsonArsenal",
       "last_sent": null,
       "newest": 1796639443.929472,
-      "pending": "{\"key\": \"itamjura-CrimsonArsenal\", \"name\": \"CrimsonArsenal\", \"owner\": \"itamjura\", \"version\": \"0.1.0\", \"created\": 1796639443.929472, \"website\": \"https://gitlab.com/vrisingmods/armory.crimsonarsenal\", \"description\": \"Eight new weapons for V Rising, one per melee type, with their own models, icons and names. Craftable at the Anvil. A content pack for the Armory framework, install on server and every client.\", \"url\": \"https://thunderstore.io/c/v-rising/p/itamjura/CrimsonArsenal/\", \"icon\": \"https://ccdn.thunderstore.io/live/repository/icons/itamjura-CrimsonArsenal-0.1.0.png\", \"downloads\": 66, \"categories\": \"Mods, Server, Gloomrot Update, Oakveil Update, Client, 1.0 Update\"}",
+      "pending": "{\"key\": \"itamjura-CrimsonArsenal\", \"name\": \"CrimsonArsenal\", \"owner\": \"itamjura\", \"version\": \"0.1.0\", \"created\": 1796639443.929472, \"website\": \"https://gitlab.com/vrisingmods/armory.crimsonarsenal\", \"description\": \"Eight new weapons for V Rising, one per melee type, with their own models, icons and names. Craftable at the Anvil. A content pack for the Armory framework, install on server and every client.\", \"url\": \"https://thunderstore.io/c/v-rising/p/itamjura/CrimsonArsenal/\", \"icon\": \"https://ccdn.thunderstore.io/live/repository/icons/itamjura-CrimsonArsenal-0.1.0.png\", \"downloads\": 67, \"categories\": \"Mods, Server, Gloomrot Update, Oakveil Update, Client, 1.0 Update\"}",
       "version": "0.1.0"
     },
     {
