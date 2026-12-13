@@ -1024,7 +1024,7 @@
       "key": "Tomato144-PVESieges",
       "last_sent": null,
       "newest": 1793804265.00728,
-      "pending": "{\"key\": \"Tomato144-PVESieges\", \"name\": \"PVESieges\", \"owner\": \"Tomato144\", \"version\": \"1.0.363\", \"created\": 1793804265.00728, \"website\": \"\", \"description\": \"PvE castle sieges: bandits, militia, the Legion and more raid your castle in waves. Sappers bomb your gates, Raid Captains lead the charge, V Blood kills bring revenge raids. Win for loot.\", \"url\": \"https://thunderstore.io/c/v-rising/p/Tomato144/PVESieges/\", \"icon\": \"https://ccdn.thunderstore.io/live/repository/icons/Tomato144-PVESieges-1.0.363.png\", \"downloads\": 2048, \"categories\": \"Mods, Server\"}",
+      "pending": "{\"key\": \"Tomato144-PVESieges\", \"name\": \"PVESieges\", \"owner\": \"Tomato144\", \"version\": \"1.0.363\", \"created\": 1793804265.00728, \"website\": \"\", \"description\": \"PvE castle sieges: bandits, militia, the Legion and more raid your castle in waves. Sappers bomb your gates, Raid Captains lead the charge, V Blood kills bring revenge raids. Win for loot.\", \"url\": \"https://thunderstore.io/c/v-rising/p/Tomato144/PVESieges/\", \"icon\": \"https://ccdn.thunderstore.io/live/repository/icons/Tomato144-PVESieges-1.0.363.png\", \"downloads\": 2050, \"categories\": \"Mods, Server\"}",
       "version": "1.0.363"
     },
     {
@@ -1233,9 +1233,9 @@
     {
       "key": "Victor212-VRISING_VIVA",
       "last_sent": null,
-      "newest": 1797182414.818295,
-      "pending": "{\"key\": \"Victor212-VRISING_VIVA\", \"name\": \"VRISING_VIVA\", \"owner\": \"Victor212\", \"version\": \"0.10.342\", \"created\": 1797182414.818295, \"website\": \"\", \"description\": \"Cliente do VRISING VIVA com efeitos dos chefes e dungeons, painel de habilidades, selos e ajustes de c\\u00e2mera.\", \"url\": \"https://thunderstore.io/c/v-rising/p/Victor212/VRISING_VIVA/\", \"icon\": \"https://ccdn.thunderstore.io/live/repository/icons/Victor212-VRISING_VIVA-0.10.342.png\", \"downloads\": 52, \"categories\": \"Mods, Client\"}",
-      "version": "0.10.342"
+      "newest": 1797204612.120433,
+      "pending": "{\"key\": \"Victor212-VRISING_VIVA\", \"name\": \"VRISING_VIVA\", \"owner\": \"Victor212\", \"version\": \"0.10.345\", \"created\": 1797204612.120433, \"website\": \"\", \"description\": \"Cliente do VRISING VIVA com efeitos dos chefes, dungeons, painel de habilidades, selos, c\\u00e2mera e grupos.\", \"url\": \"https://thunderstore.io/c/v-rising/p/Victor212/VRISING_VIVA/\", \"icon\": \"https://ccdn.thunderstore.io/live/repository/icons/Victor212-VRISING_VIVA-0.10.345.png\", \"downloads\": 52, \"categories\": \"Mods, Client\"}",
+      "version": "0.10.345"
     },
     {
       "key": "Voits1-UniversalCooldownUI",
@@ -1430,7 +1430,7 @@
       "key": "ebkr-r2modman",
       "last_sent": null,
       "newest": 1793235215.419665,
-      "pending": "{\"key\": \"ebkr-r2modman\", \"name\": \"r2modman\", \"owner\": \"ebkr\", \"version\": \"3.2.21\", \"created\": 1793235215.419665, \"website\": \"https://github.com/ebkr/r2modmanPlus\", \"description\": \"A simple and easy to use mod manager for many games using Thunderstore\", \"url\": \"https://thunderstore.io/c/v-rising/p/ebkr/r2modman/\", \"icon\": \"https://ccdn.thunderstore.io/live/repository/icons/ebkr-r2modman-3.2.21.png\", \"downloads\": 10962588, \"categories\": \"Gloomrot Update, 1.0 Update\"}",
+      "pending": "{\"key\": \"ebkr-r2modman\", \"name\": \"r2modman\", \"owner\": \"ebkr\", \"version\": \"3.2.21\", \"created\": 1793235215.419665, \"website\": \"https://github.com/ebkr/r2modmanPlus\", \"description\": \"A simple and easy to use mod manager for many games using Thunderstore\", \"url\": \"https://thunderstore.io/c/v-rising/p/ebkr/r2modman/\", \"icon\": \"https://ccdn.thunderstore.io/live/repository/icons/ebkr-r2modman-3.2.21.png\", \"downloads\": 10962761, \"categories\": \"Gloomrot Update, 1.0 Update\"}",
       "version": "3.2.21"
     },
     {
@@ -1808,7 +1808,7 @@
       "key": "skytech6-CrimsonClans",
       "last_sent": null,
       "newest": 1794092704.287702,
-      "pending": "{\"key\": \"skytech6-CrimsonClans\", \"name\": \"CrimsonClans\", \"owner\": \"skytech6\", \"version\": \"2.1.2\", \"created\": 1794092704.287702, \"website\": \"https://discord.gg/xzd5U5cNyD\", \"description\": \"Extension to Clans: Hearts per Clan and more!\", \"url\": \"https://thunderstore.io/c/v-rising/p/skytech6/CrimsonClans/\", \"icon\": \"https://ccdn.thunderstore.io/live/repository/icons/skytech6-CrimsonClans-2.1.2.png\", \"downloads\": 3141, \"categories\": \"Oakveil Update, Mods, Server, 1.0 Update\"}",
+      "pending": "{\"key\": \"skytech6-CrimsonClans\", \"name\": \"CrimsonClans\", \"owner\": \"skytech6\", \"version\": \"2.1.2\", \"created\": 1794092704.287702, \"website\": \"https://discord.gg/xzd5U5cNyD\", \"description\": \"Extension to Clans: Hearts per Clan and more!\", \"url\": \"https://thunderstore.io/c/v-rising/p/skytech6/CrimsonClans/\", \"icon\": \"https://ccdn.thunderstore.io/live/repository/icons/skytech6-CrimsonClans-2.1.2.png\", \"downloads\": 3142, \"categories\": \"Oakveil Update, Mods, Server, 1.0 Update\"}",
       "version": "2.1.2"
     },
     {
@@ -2004,49 +2004,49 @@
       "key": "zeeCameLsnake-ConVicted",
       "last_sent": null,
       "newest": 1795838203.880147,
-      "pending": "{\"key\": \"zeeCameLsnake-ConVicted\", \"name\": \"ConVicted\", \"owner\": \"zeeCameLsnake\", \"version\": \"1.1.1\", \"created\": 1795838203.880147, \"website\": \"https://www.nexusmods.com/vrising/mods/60\", \"description\": \"Keep your minions (and even fire, if enabled) from killing the targets you pick, keep the floating health bars in Blood Hunger, dim or switch off its red screen, and see when a unit can be subdued and who can't become a servant!\", \"url\": \"https://thunderstore.io/c/v-rising/p/zeeCameLsnake/ConVicted/\", \"icon\": \"https://ccdn.thunderstore.io/live/repository/icons/zeeCameLsnake-ConVicted-1.1.1.png\", \"downloads\": 245, \"categories\": \"Oakveil Update, Mods, Server, Client\"}",
+      "pending": "{\"key\": \"zeeCameLsnake-ConVicted\", \"name\": \"ConVicted\", \"owner\": \"zeeCameLsnake\", \"version\": \"1.1.1\", \"created\": 1795838203.880147, \"website\": \"https://www.nexusmods.com/vrising/mods/60\", \"description\": \"Keep your minions (and even fire, if enabled) from killing the targets you pick, keep the floating health bars in Blood Hunger, dim or switch off its red screen, and see when a unit can be subdued and who can't become a servant!\", \"url\": \"https://thunderstore.io/c/v-rising/p/zeeCameLsnake/ConVicted/\", \"icon\": \"https://ccdn.thunderstore.io/live/repository/icons/zeeCameLsnake-ConVicted-1.1.1.png\", \"downloads\": 247, \"categories\": \"Oakveil Update, Mods, Server, Client\"}",
       "version": "1.1.1"
     },
     {
       "key": "zeeCameLsnake-Horse_Appraiser",
       "last_sent": null,
       "newest": 1793661918.33326,
-      "pending": "{\"key\": \"zeeCameLsnake-Horse_Appraiser\", \"name\": \"Horse_Appraiser\", \"owner\": \"zeeCameLsnake\", \"version\": \"1.0.0\", \"created\": 1793661918.33326, \"website\": \"https://www.nexusmods.com/vrising/mods/52\", \"description\": \"Which horse should you steal? Decide in seconds: percent of max per stat, color-coded weak/average/strong rolls and a weighted 0-10 rating, right in the horse window.\", \"url\": \"https://thunderstore.io/c/v-rising/p/zeeCameLsnake/Horse_Appraiser/\", \"icon\": \"https://ccdn.thunderstore.io/live/repository/icons/zeeCameLsnake-Horse_Appraiser-1.0.0.png\", \"downloads\": 306, \"categories\": \"Oakveil Update, Mods, 1.0 Update, Client\"}",
+      "pending": "{\"key\": \"zeeCameLsnake-Horse_Appraiser\", \"name\": \"Horse_Appraiser\", \"owner\": \"zeeCameLsnake\", \"version\": \"1.0.0\", \"created\": 1793661918.33326, \"website\": \"https://www.nexusmods.com/vrising/mods/52\", \"description\": \"Which horse should you steal? Decide in seconds: percent of max per stat, color-coded weak/average/strong rolls and a weighted 0-10 rating, right in the horse window.\", \"url\": \"https://thunderstore.io/c/v-rising/p/zeeCameLsnake/Horse_Appraiser/\", \"icon\": \"https://ccdn.thunderstore.io/live/repository/icons/zeeCameLsnake-Horse_Appraiser-1.0.0.png\", \"downloads\": 307, \"categories\": \"Oakveil Update, Mods, 1.0 Update, Client\"}",
       "version": "1.0.0"
     },
     {
       "key": "zeeCameLsnake-PinVentory",
       "last_sent": null,
       "newest": 1794326923.177713,
-      "pending": "{\"key\": \"zeeCameLsnake-PinVentory\", \"name\": \"PinVentory\", \"owner\": \"zeeCameLsnake\", \"version\": \"1.0.0\", \"created\": 1794326923.177713, \"website\": \"https://www.nexusmods.com/vrising/mods/58\", \"description\": \"Keep every item where you want it: pin items to inventory slots, and Sort, Quick Send, KindredLogistics and picking up your death bag keep them there. Ghost icons show what belongs where.\", \"url\": \"https://thunderstore.io/c/v-rising/p/zeeCameLsnake/PinVentory/\", \"icon\": \"https://ccdn.thunderstore.io/live/repository/icons/zeeCameLsnake-PinVentory-1.0.0.png\", \"downloads\": 231, \"categories\": \"Oakveil Update, Mods, Server, Client\"}",
+      "pending": "{\"key\": \"zeeCameLsnake-PinVentory\", \"name\": \"PinVentory\", \"owner\": \"zeeCameLsnake\", \"version\": \"1.0.0\", \"created\": 1794326923.177713, \"website\": \"https://www.nexusmods.com/vrising/mods/58\", \"description\": \"Keep every item where you want it: pin items to inventory slots, and Sort, Quick Send, KindredLogistics and picking up your death bag keep them there. Ghost icons show what belongs where.\", \"url\": \"https://thunderstore.io/c/v-rising/p/zeeCameLsnake/PinVentory/\", \"icon\": \"https://ccdn.thunderstore.io/live/repository/icons/zeeCameLsnake-PinVentory-1.0.0.png\", \"downloads\": 232, \"categories\": \"Oakveil Update, Mods, Server, Client\"}",
       "version": "1.0.0"
     },
     {
       "key": "zeeCameLsnake-Solo_Pause",
       "last_sent": null,
       "newest": 1795450996.548689,
-      "pending": "{\"key\": \"zeeCameLsnake-Solo_Pause\", \"name\": \"Solo_Pause\", \"owner\": \"zeeCameLsnake\", \"version\": \"1.1.0\", \"created\": 1795450996.548689, \"website\": \"https://www.nexusmods.com/vrising/mods/56\", \"description\": \"Need a break? Just press ESC: the world pauses automatically while the menu is open and resumes when you close it. No more clicking Pause every time. For solo and local games.\", \"url\": \"https://thunderstore.io/c/v-rising/p/zeeCameLsnake/Solo_Pause/\", \"icon\": \"https://ccdn.thunderstore.io/live/repository/icons/zeeCameLsnake-Solo_Pause-1.1.0.png\", \"downloads\": 358, \"categories\": \"Oakveil Update, Mods, 1.0 Update, Client\"}",
+      "pending": "{\"key\": \"zeeCameLsnake-Solo_Pause\", \"name\": \"Solo_Pause\", \"owner\": \"zeeCameLsnake\", \"version\": \"1.1.0\", \"created\": 1795450996.548689, \"website\": \"https://www.nexusmods.com/vrising/mods/56\", \"description\": \"Need a break? Just press ESC: the world pauses automatically while the menu is open and resumes when you close it. No more clicking Pause every time. For solo and local games.\", \"url\": \"https://thunderstore.io/c/v-rising/p/zeeCameLsnake/Solo_Pause/\", \"icon\": \"https://ccdn.thunderstore.io/live/repository/icons/zeeCameLsnake-Solo_Pause-1.1.0.png\", \"downloads\": 359, \"categories\": \"Oakveil Update, Mods, 1.0 Update, Client\"}",
       "version": "1.1.0"
     },
     {
       "key": "zeeCameLsnake-V_Blood_Tracker",
       "last_sent": null,
       "newest": 1795824985.402939,
-      "pending": "{\"key\": \"zeeCameLsnake-V_Blood_Tracker\", \"name\": \"V_Blood_Tracker\", \"owner\": \"zeeCameLsnake\", \"version\": \"1.1.0\", \"created\": 1795824985.402939, \"website\": \"https://www.nexusmods.com/vrising/mods/50\", \"description\": \"Shows the live direction and distance in meters to the tracked V Blood in the HUD tracking line, and lets you choose how often the blood trail appears.\", \"url\": \"https://thunderstore.io/c/v-rising/p/zeeCameLsnake/V_Blood_Tracker/\", \"icon\": \"https://ccdn.thunderstore.io/live/repository/icons/zeeCameLsnake-V_Blood_Tracker-1.1.0.png\", \"downloads\": 633, \"categories\": \"Oakveil Update, Mods, Client\"}",
+      "pending": "{\"key\": \"zeeCameLsnake-V_Blood_Tracker\", \"name\": \"V_Blood_Tracker\", \"owner\": \"zeeCameLsnake\", \"version\": \"1.1.0\", \"created\": 1795824985.402939, \"website\": \"https://www.nexusmods.com/vrising/mods/50\", \"description\": \"Shows the live direction and distance in meters to the tracked V Blood in the HUD tracking line, and lets you choose how often the blood trail appears.\", \"url\": \"https://thunderstore.io/c/v-rising/p/zeeCameLsnake/V_Blood_Tracker/\", \"icon\": \"https://ccdn.thunderstore.io/live/repository/icons/zeeCameLsnake-V_Blood_Tracker-1.1.0.png\", \"downloads\": 634, \"categories\": \"Oakveil Update, Mods, Client\"}",
       "version": "1.1.0"
     },
     {
       "key": "zeeCameLsnake-Vampire_Auras",
       "last_sent": null,
       "newest": 1795798427.915287,
-      "pending": "{\"key\": \"zeeCameLsnake-Vampire_Auras\", \"name\": \"Vampire_Auras\", \"owner\": \"zeeCameLsnake\", \"version\": \"1.0.0\", \"created\": 1795798427.915287, \"website\": \"https://www.nexusmods.com/vrising/mods/63\", \"description\": \"Keep your cooldowns in sight: place copies of your ability bar slots anywhere on your screen, right where you look during a fight. They pulse, glow, flash and chime the moment an ability is ready.\", \"url\": \"https://thunderstore.io/c/v-rising/p/zeeCameLsnake/Vampire_Auras/\", \"icon\": \"https://ccdn.thunderstore.io/live/repository/icons/zeeCameLsnake-Vampire_Auras-1.0.0.png\", \"downloads\": 94, \"categories\": \"Oakveil Update, Mods, Server, Client\"}",
+      "pending": "{\"key\": \"zeeCameLsnake-Vampire_Auras\", \"name\": \"Vampire_Auras\", \"owner\": \"zeeCameLsnake\", \"version\": \"1.0.0\", \"created\": 1795798427.915287, \"website\": \"https://www.nexusmods.com/vrising/mods/63\", \"description\": \"Keep your cooldowns in sight: place copies of your ability bar slots anywhere on your screen, right where you look during a fight. They pulse, glow, flash and chime the moment an ability is ready.\", \"url\": \"https://thunderstore.io/c/v-rising/p/zeeCameLsnake/Vampire_Auras/\", \"icon\": \"https://ccdn.thunderstore.io/live/repository/icons/zeeCameLsnake-Vampire_Auras-1.0.0.png\", \"downloads\": 95, \"categories\": \"Oakveil Update, Mods, Server, Client\"}",
       "version": "1.0.0"
     },
     {
       "key": "zeeCameLsnake-VeinControl",
       "last_sent": null,
       "newest": 1795166472.959997,
-      "pending": "{\"key\": \"zeeCameLsnake-VeinControl\", \"name\": \"VeinControl\", \"owner\": \"zeeCameLsnake\", \"version\": \"1.0.0\", \"created\": 1795166472.959997, \"website\": \"https://www.nexusmods.com/vrising/mods/61\", \"description\": \"The bite you can take back: stop a feed early with your interrupt key, and your high-blood target survives. Biting gets its own key, so Interact grabs the loot next to wounded enemies instead of their throat.\", \"url\": \"https://thunderstore.io/c/v-rising/p/zeeCameLsnake/VeinControl/\", \"icon\": \"https://ccdn.thunderstore.io/live/repository/icons/zeeCameLsnake-VeinControl-1.0.0.png\", \"downloads\": 99, \"categories\": \"Oakveil Update, Mods, Server, Client\"}",
+      "pending": "{\"key\": \"zeeCameLsnake-VeinControl\", \"name\": \"VeinControl\", \"owner\": \"zeeCameLsnake\", \"version\": \"1.0.0\", \"created\": 1795166472.959997, \"website\": \"https://www.nexusmods.com/vrising/mods/61\", \"description\": \"The bite you can take back: stop a feed early with your interrupt key, and your high-blood target survives. Biting gets its own key, so Interact grabs the loot next to wounded enemies instead of their throat.\", \"url\": \"https://thunderstore.io/c/v-rising/p/zeeCameLsnake/VeinControl/\", \"icon\": \"https://ccdn.thunderstore.io/live/repository/icons/zeeCameLsnake-VeinControl-1.0.0.png\", \"downloads\": 100, \"categories\": \"Oakveil Update, Mods, Server, Client\"}",
       "version": "1.0.0"
     },
     {
