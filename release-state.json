@@ -569,7 +569,7 @@
       "key": "Loto-Grimoire",
       "last_sent": null,
       "newest": 1794073297.027175,
-      "pending": "{\"key\": \"Loto-Grimoire\", \"name\": \"Grimoire\", \"owner\": \"Loto\", \"version\": \"2.42.185\", \"created\": 1794073297.027175, \"website\": \"\", \"description\": \"Client-side interface for Reliquary, Voidfall, and PerkShop on compatible V Rising servers.\", \"url\": \"https://thunderstore.io/c/v-rising/p/Loto/Grimoire/\", \"icon\": \"https://ccdn.thunderstore.io/live/repository/icons/Loto-Grimoire-2.42.185.png\", \"downloads\": 6026, \"categories\": \"Oakveil Update\"}",
+      "pending": "{\"key\": \"Loto-Grimoire\", \"name\": \"Grimoire\", \"owner\": \"Loto\", \"version\": \"2.42.185\", \"created\": 1794073297.027175, \"website\": \"\", \"description\": \"Client-side interface for Reliquary, Voidfall, and PerkShop on compatible V Rising servers.\", \"url\": \"https://thunderstore.io/c/v-rising/p/Loto/Grimoire/\", \"icon\": \"https://ccdn.thunderstore.io/live/repository/icons/Loto-Grimoire-2.42.185.png\", \"downloads\": 6025, \"categories\": \"Oakveil Update\"}",
       "version": "2.42.185"
     },
     {
@@ -1234,7 +1234,7 @@
       "key": "Victor212-VRISING_VIVA",
       "last_sent": null,
       "newest": 1797182414.818295,
-      "pending": "{\"key\": \"Victor212-VRISING_VIVA\", \"name\": \"VRISING_VIVA\", \"owner\": \"Victor212\", \"version\": \"0.10.342\", \"created\": 1797182414.818295, \"website\": \"\", \"description\": \"Cliente do VRISING VIVA com efeitos dos chefes e dungeons, painel de habilidades, selos e ajustes de c\\u00e2mera.\", \"url\": \"https://thunderstore.io/c/v-rising/p/Victor212/VRISING_VIVA/\", \"icon\": \"https://ccdn.thunderstore.io/live/repository/icons/Victor212-VRISING_VIVA-0.10.342.png\", \"downloads\": 52, \"categories\": \"Mods, Client\"}",
+      "pending": "{\"key\": \"Victor212-VRISING_VIVA\", \"name\": \"VRISING_VIVA\", \"owner\": \"Victor212\", \"version\": \"0.10.342\", \"created\": 1797182414.818295, \"website\": \"\", \"description\": \"Cliente do VRISING VIVA com efeitos dos chefes e dungeons, painel de habilidades, selos e ajustes de c\\u00e2mera.\", \"url\": \"https://thunderstore.io/c/v-rising/p/Victor212/VRISING_VIVA/\", \"icon\": \"https://ccdn.thunderstore.io/live/repository/icons/Victor212-VRISING_VIVA-0.10.342.png\", \"downloads\": 50, \"categories\": \"Mods, Client\"}",
       "version": "0.10.342"
     },
     {
@@ -1430,7 +1430,7 @@
       "key": "ebkr-r2modman",
       "last_sent": null,
       "newest": 1793235215.419665,
-      "pending": "{\"key\": \"ebkr-r2modman\", \"name\": \"r2modman\", \"owner\": \"ebkr\", \"version\": \"3.2.21\", \"created\": 1793235215.419665, \"website\": \"https://github.com/ebkr/r2modmanPlus\", \"description\": \"A simple and easy to use mod manager for many games using Thunderstore\", \"url\": \"https://thunderstore.io/c/v-rising/p/ebkr/r2modman/\", \"icon\": \"https://ccdn.thunderstore.io/live/repository/icons/ebkr-r2modman-3.2.21.png\", \"downloads\": 10962588, \"categories\": \"Gloomrot Update, 1.0 Update\"}",
+      "pending": "{\"key\": \"ebkr-r2modman\", \"name\": \"r2modman\", \"owner\": \"ebkr\", \"version\": \"3.2.21\", \"created\": 1793235215.419665, \"website\": \"https://github.com/ebkr/r2modmanPlus\", \"description\": \"A simple and easy to use mod manager for many games using Thunderstore\", \"url\": \"https://thunderstore.io/c/v-rising/p/ebkr/r2modman/\", \"icon\": \"https://ccdn.thunderstore.io/live/repository/icons/ebkr-r2modman-3.2.21.png\", \"downloads\": 10962406, \"categories\": \"Gloomrot Update, 1.0 Update\"}",
       "version": "3.2.21"
     },
     {
@@ -1542,7 +1542,7 @@
       "key": "itamjura-Armory",
       "last_sent": null,
       "newest": 1796639508.36302,
-      "pending": "{\"key\": \"itamjura-Armory\", \"name\": \"Armory\", \"owner\": \"itamjura\", \"version\": \"0.2.1\", \"created\": 1796639508.36302, \"website\": \"https://gitlab.com/vrisingmods/armory\", \"description\": \"Framework for custom V Rising weapons and armor with their own 3D models, icons, names, stats and recipes. Content comes as data packs (JSON + asset bundle). Install on server and every client.\", \"url\": \"https://thunderstore.io/c/v-rising/p/itamjura/Armory/\", \"icon\": \"https://ccdn.thunderstore.io/live/repository/icons/itamjura-Armory-0.2.1.png\", \"downloads\": 96, \"categories\": \"Oakveil Update, Gloomrot Update, Mods, 1.0 Update, Client, Tools, Server\"}",
+      "pending": "{\"key\": \"itamjura-Armory\", \"name\": \"Armory\", \"owner\": \"itamjura\", \"version\": \"0.2.1\", \"created\": 1796639508.36302, \"website\": \"https://gitlab.com/vrisingmods/armory\", \"description\": \"Framework for custom V Rising weapons and armor with their own 3D models, icons, names, stats and recipes. Content comes as data packs (JSON + asset bundle). Install on server and every client.\", \"url\": \"https://thunderstore.io/c/v-rising/p/itamjura/Armory/\", \"icon\": \"https://ccdn.thunderstore.io/live/repository/icons/itamjura-Armory-0.2.1.png\", \"downloads\": 94, \"categories\": \"Oakveil Update, Gloomrot Update, Mods, 1.0 Update, Client, Tools, Server\"}",
       "version": "0.2.1"
     },
     {
@@ -1808,7 +1808,7 @@
       "key": "skytech6-CrimsonClans",
       "last_sent": null,
       "newest": 1794092704.287702,
-      "pending": "{\"key\": \"skytech6-CrimsonClans\", \"name\": \"CrimsonClans\", \"owner\": \"skytech6\", \"version\": \"2.1.2\", \"created\": 1794092704.287702, \"website\": \"https://discord.gg/xzd5U5cNyD\", \"description\": \"Extension to Clans: Hearts per Clan and more!\", \"url\": \"https://thunderstore.io/c/v-rising/p/skytech6/CrimsonClans/\", \"icon\": \"https://ccdn.thunderstore.io/live/repository/icons/skytech6-CrimsonClans-2.1.2.png\", \"downloads\": 3141, \"categories\": \"Oakveil Update, Mods, Server, 1.0 Update\"}",
+      "pending": "{\"key\": \"skytech6-CrimsonClans\", \"name\": \"CrimsonClans\", \"owner\": \"skytech6\", \"version\": \"2.1.2\", \"created\": 1794092704.287702, \"website\": \"https://discord.gg/xzd5U5cNyD\", \"description\": \"Extension to Clans: Hearts per Clan and more!\", \"url\": \"https://thunderstore.io/c/v-rising/p/skytech6/CrimsonClans/\", \"icon\": \"https://ccdn.thunderstore.io/live/repository/icons/skytech6-CrimsonClans-2.1.2.png\", \"downloads\": 3139, \"categories\": \"Oakveil Update, Mods, Server, 1.0 Update\"}",
       "version": "2.1.2"
     },
     {
