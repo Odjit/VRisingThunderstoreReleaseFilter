@@ -1233,9 +1233,9 @@
     {
       "key": "Victor212-VRISING_VIVA",
       "last_sent": null,
-      "newest": 1795902873.169938,
-      "pending": "{\"key\": \"Victor212-VRISING_VIVA\", \"name\": \"VRISING_VIVA\", \"owner\": \"Victor212\", \"version\": \"0.10.98\", \"created\": 1795902873.169938, \"website\": \"\", \"description\": \"Cliente do servidor VRISING VIVA. Exibe os efeitos das dungeons, os avisos de combate e o painel de habilidades.\", \"url\": \"https://thunderstore.io/c/v-rising/p/Victor212/VRISING_VIVA/\", \"icon\": \"https://ccdn.thunderstore.io/live/repository/icons/Victor212-VRISING_VIVA-0.10.98.png\", \"downloads\": 49, \"categories\": \"Mods, Server, Client\"}",
-      "version": "0.10.98"
+      "newest": 1797182414.818295,
+      "pending": "{\"key\": \"Victor212-VRISING_VIVA\", \"name\": \"VRISING_VIVA\", \"owner\": \"Victor212\", \"version\": \"0.10.342\", \"created\": 1797182414.818295, \"website\": \"\", \"description\": \"Cliente do VRISING VIVA com efeitos dos chefes e dungeons, painel de habilidades, selos e ajustes de c\\u00e2mera.\", \"url\": \"https://thunderstore.io/c/v-rising/p/Victor212/VRISING_VIVA/\", \"icon\": \"https://ccdn.thunderstore.io/live/repository/icons/Victor212-VRISING_VIVA-0.10.342.png\", \"downloads\": 50, \"categories\": \"Mods, Client\"}",
+      "version": "0.10.342"
     },
     {
       "key": "Voits1-UniversalCooldownUI",
@@ -1430,7 +1430,7 @@
       "key": "ebkr-r2modman",
       "last_sent": null,
       "newest": 1793235215.419665,
-      "pending": "{\"key\": \"ebkr-r2modman\", \"name\": \"r2modman\", \"owner\": \"ebkr\", \"version\": \"3.2.21\", \"created\": 1793235215.419665, \"website\": \"https://github.com/ebkr/r2modmanPlus\", \"description\": \"A simple and easy to use mod manager for many games using Thunderstore\", \"url\": \"https://thunderstore.io/c/v-rising/p/ebkr/r2modman/\", \"icon\": \"https://ccdn.thunderstore.io/live/repository/icons/ebkr-r2modman-3.2.21.png\", \"downloads\": 10961248, \"categories\": \"Gloomrot Update, 1.0 Update\"}",
+      "pending": "{\"key\": \"ebkr-r2modman\", \"name\": \"r2modman\", \"owner\": \"ebkr\", \"version\": \"3.2.21\", \"created\": 1793235215.419665, \"website\": \"https://github.com/ebkr/r2modmanPlus\", \"description\": \"A simple and easy to use mod manager for many games using Thunderstore\", \"url\": \"https://thunderstore.io/c/v-rising/p/ebkr/r2modman/\", \"icon\": \"https://ccdn.thunderstore.io/live/repository/icons/ebkr-r2modman-3.2.21.png\", \"downloads\": 10961509, \"categories\": \"Gloomrot Update, 1.0 Update\"}",
       "version": "3.2.21"
     },
     {
@@ -1500,7 +1500,7 @@
       "key": "iShamTeam-CommandBinds",
       "last_sent": null,
       "newest": 1793199149.280861,
-      "pending": "{\"key\": \"iShamTeam-CommandBinds\", \"name\": \"CommandBinds\", \"owner\": \"iShamTeam\", \"version\": \"1.0.1\", \"created\": 1793199149.280861, \"website\": \"\", \"description\": \"Macros for chat commands: up to 6 commands per macro, run from a key combo, an on-screen button or the macro menu. Client only.\", \"url\": \"https://thunderstore.io/c/v-rising/p/iShamTeam/CommandBinds/\", \"icon\": \"https://ccdn.thunderstore.io/live/repository/icons/iShamTeam-CommandBinds-1.0.1.png\", \"downloads\": 271, \"categories\": \"Tools, Oakveil Update, Mods, Client\"}",
+      "pending": "{\"key\": \"iShamTeam-CommandBinds\", \"name\": \"CommandBinds\", \"owner\": \"iShamTeam\", \"version\": \"1.0.1\", \"created\": 1793199149.280861, \"website\": \"\", \"description\": \"Macros for chat commands: up to 6 commands per macro, run from a key combo, an on-screen button or the macro menu. Client only.\", \"url\": \"https://thunderstore.io/c/v-rising/p/iShamTeam/CommandBinds/\", \"icon\": \"https://ccdn.thunderstore.io/live/repository/icons/iShamTeam-CommandBinds-1.0.1.png\", \"downloads\": 272, \"categories\": \"Tools, Oakveil Update, Mods, Client\"}",
       "version": "1.0.1"
     },
     {
@@ -1843,7 +1843,7 @@
       "key": "skytech6-CrimsonFOV",
       "last_sent": null,
       "newest": 1794088027.262407,
-      "pending": "{\"key\": \"skytech6-CrimsonFOV\", \"name\": \"CrimsonFOV\", \"owner\": \"skytech6\", \"version\": \"1.0.2\", \"created\": 1794088027.262407, \"website\": \"https://discord.gg/xzd5U5cNyD\", \"description\": \"Modifies the client camera field of view\", \"url\": \"https://thunderstore.io/c/v-rising/p/skytech6/CrimsonFOV/\", \"icon\": \"https://ccdn.thunderstore.io/live/repository/icons/skytech6-CrimsonFOV-1.0.2.png\", \"downloads\": 6176, \"categories\": \"Oakveil Update, Mods, 1.0 Update, Client\"}",
+      "pending": "{\"key\": \"skytech6-CrimsonFOV\", \"name\": \"CrimsonFOV\", \"owner\": \"skytech6\", \"version\": \"1.0.2\", \"created\": 1794088027.262407, \"website\": \"https://discord.gg/xzd5U5cNyD\", \"description\": \"Modifies the client camera field of view\", \"url\": \"https://thunderstore.io/c/v-rising/p/skytech6/CrimsonFOV/\", \"icon\": \"https://ccdn.thunderstore.io/live/repository/icons/skytech6-CrimsonFOV-1.0.2.png\", \"downloads\": 6177, \"categories\": \"Oakveil Update, Mods, 1.0 Update, Client\"}",
       "version": "1.0.2"
     },
     {
@@ -1934,7 +1934,7 @@
       "key": "skytech6-CrimsonUtility",
       "last_sent": null,
       "newest": 1794149330.5187,
-      "pending": "{\"key\": \"skytech6-CrimsonUtility\", \"name\": \"CrimsonUtility\", \"owner\": \"skytech6\", \"version\": \"0.1.4\", \"created\": 1794149330.5187, \"website\": \"https://discord.gg/xzd5U5cNyD\", \"description\": \"Server admin tools for raids, castles, player activity, teleportation, and crafting restrictions.\", \"url\": \"https://thunderstore.io/c/v-rising/p/skytech6/CrimsonUtility/\", \"icon\": \"https://ccdn.thunderstore.io/live/repository/icons/skytech6-CrimsonUtility-0.1.4.png\", \"downloads\": 134, \"categories\": \"Oakveil Update, Mods, Server\"}",
+      "pending": "{\"key\": \"skytech6-CrimsonUtility\", \"name\": \"CrimsonUtility\", \"owner\": \"skytech6\", \"version\": \"0.1.4\", \"created\": 1794149330.5187, \"website\": \"https://discord.gg/xzd5U5cNyD\", \"description\": \"Server admin tools for raids, castles, player activity, teleportation, and crafting restrictions.\", \"url\": \"https://thunderstore.io/c/v-rising/p/skytech6/CrimsonUtility/\", \"icon\": \"https://ccdn.thunderstore.io/live/repository/icons/skytech6-CrimsonUtility-0.1.4.png\", \"downloads\": 135, \"categories\": \"Oakveil Update, Mods, Server\"}",
       "version": "0.1.4"
     },
     {
