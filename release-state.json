@@ -331,7 +331,7 @@
       "key": "FAiNEL-faitp",
       "last_sent": null,
       "newest": 1796462686.72851,
-      "pending": "{\"key\": \"FAiNEL-faitp\", \"name\": \"faitp\", \"owner\": \"FAiNEL\", \"version\": \"1.2.4\", \"created\": 1796462686.72851, \"website\": \"https://wargm.ru/server/81982\", \"description\": \"Client-side teleport panel for V Rising: teleport request popup, online players roster, private/public teleport points with create/delete, castle picker for the Dusk Caller, admin tab (public point create/delete and per-player limit), ru/en interface.\", \"url\": \"https://thunderstore.io/c/v-rising/p/FAiNEL/faitp/\", \"icon\": \"https://ccdn.thunderstore.io/live/repository/icons/FAiNEL-faitp-1.2.4.png\", \"downloads\": 951, \"categories\": \"Mods, Client\"}",
+      "pending": "{\"key\": \"FAiNEL-faitp\", \"name\": \"faitp\", \"owner\": \"FAiNEL\", \"version\": \"1.2.4\", \"created\": 1796462686.72851, \"website\": \"https://wargm.ru/server/81982\", \"description\": \"Client-side teleport panel for V Rising: teleport request popup, online players roster, private/public teleport points with create/delete, castle picker for the Dusk Caller, admin tab (public point create/delete and per-player limit), ru/en interface.\", \"url\": \"https://thunderstore.io/c/v-rising/p/FAiNEL/faitp/\", \"icon\": \"https://ccdn.thunderstore.io/live/repository/icons/FAiNEL-faitp-1.2.4.png\", \"downloads\": 952, \"categories\": \"Mods, Client\"}",
       "version": "1.2.4"
     },
     {
@@ -457,7 +457,7 @@
       "key": "Jumlearn-DisableEffect",
       "last_sent": null,
       "newest": 1796308779.692321,
-      "pending": "{\"key\": \"Jumlearn-DisableEffect\", \"name\": \"DisableEffect\", \"owner\": \"Jumlearn\", \"version\": \"1.1.0\", \"created\": 1796308779.692321, \"website\": \"https://github.com/andrewhtoo/Disable-Effect.git\", \"description\": \"Removes a desire skill effect so it will not clutter your screen only Projectile skills,Barriers,Shields  will stay visible\", \"url\": \"https://thunderstore.io/c/v-rising/p/Jumlearn/DisableEffect/\", \"icon\": \"https://ccdn.thunderstore.io/live/repository/icons/Jumlearn-DisableEffect-1.1.0.png\", \"downloads\": 107, \"categories\": \"Mods, Client\"}",
+      "pending": "{\"key\": \"Jumlearn-DisableEffect\", \"name\": \"DisableEffect\", \"owner\": \"Jumlearn\", \"version\": \"1.1.0\", \"created\": 1796308779.692321, \"website\": \"https://github.com/andrewhtoo/Disable-Effect.git\", \"description\": \"Removes a desire skill effect so it will not clutter your screen only Projectile skills,Barriers,Shields  will stay visible\", \"url\": \"https://thunderstore.io/c/v-rising/p/Jumlearn/DisableEffect/\", \"icon\": \"https://ccdn.thunderstore.io/live/repository/icons/Jumlearn-DisableEffect-1.1.0.png\", \"downloads\": 108, \"categories\": \"Mods, Client\"}",
       "version": "1.1.0"
     },
     {
@@ -1437,7 +1437,7 @@
       "key": "ebkr-r2modman",
       "last_sent": null,
       "newest": 1797219729.858841,
-      "pending": "{\"key\": \"ebkr-r2modman\", \"name\": \"r2modman\", \"owner\": \"ebkr\", \"version\": \"3.2.22\", \"created\": 1797219729.858841, \"website\": \"https://github.com/ebkr/r2modmanPlus\", \"description\": \"A simple and easy to use mod manager for many games using Thunderstore\", \"url\": \"https://thunderstore.io/c/v-rising/p/ebkr/r2modman/\", \"icon\": \"https://ccdn.thunderstore.io/live/repository/icons/ebkr-r2modman-3.2.22.png\", \"downloads\": 10992012, \"categories\": \"1.0 Update, Gloomrot Update\"}",
+      "pending": "{\"key\": \"ebkr-r2modman\", \"name\": \"r2modman\", \"owner\": \"ebkr\", \"version\": \"3.2.22\", \"created\": 1797219729.858841, \"website\": \"https://github.com/ebkr/r2modmanPlus\", \"description\": \"A simple and easy to use mod manager for many games using Thunderstore\", \"url\": \"https://thunderstore.io/c/v-rising/p/ebkr/r2modman/\", \"icon\": \"https://ccdn.thunderstore.io/live/repository/icons/ebkr-r2modman-3.2.22.png\", \"downloads\": 10992238, \"categories\": \"1.0 Update, Gloomrot Update\"}",
       "version": "3.2.22"
     },
     {
@@ -1549,7 +1549,7 @@
       "key": "itamjura-Armory",
       "last_sent": null,
       "newest": 1796639508.36302,
-      "pending": "{\"key\": \"itamjura-Armory\", \"name\": \"Armory\", \"owner\": \"itamjura\", \"version\": \"0.2.1\", \"created\": 1796639508.36302, \"website\": \"https://gitlab.com/vrisingmods/armory\", \"description\": \"Framework for custom V Rising weapons and armor with their own 3D models, icons, names, stats and recipes. Content comes as data packs (JSON + asset bundle). Install on server and every client.\", \"url\": \"https://thunderstore.io/c/v-rising/p/itamjura/Armory/\", \"icon\": \"https://ccdn.thunderstore.io/live/repository/icons/itamjura-Armory-0.2.1.png\", \"downloads\": 150, \"categories\": \"Oakveil Update, 1.0 Update, Client, Server, Mods, Gloomrot Update, Tools\"}",
+      "pending": "{\"key\": \"itamjura-Armory\", \"name\": \"Armory\", \"owner\": \"itamjura\", \"version\": \"0.2.1\", \"created\": 1796639508.36302, \"website\": \"https://gitlab.com/vrisingmods/armory\", \"description\": \"Framework for custom V Rising weapons and armor with their own 3D models, icons, names, stats and recipes. Content comes as data packs (JSON + asset bundle). Install on server and every client.\", \"url\": \"https://thunderstore.io/c/v-rising/p/itamjura/Armory/\", \"icon\": \"https://ccdn.thunderstore.io/live/repository/icons/itamjura-Armory-0.2.1.png\", \"downloads\": 151, \"categories\": \"Oakveil Update, 1.0 Update, Client, Server, Mods, Gloomrot Update, Tools\"}",
       "version": "0.2.1"
     },
     {
@@ -1801,7 +1801,7 @@
       "key": "skytech6-CrimsonBanned",
       "last_sent": null,
       "newest": 1794091145.311186,
-      "pending": "{\"key\": \"skytech6-CrimsonBanned\", \"name\": \"CrimsonBanned\", \"owner\": \"skytech6\", \"version\": \"2.1.1\", \"created\": 1794091145.311186, \"website\": \"https://discord.gg/xzd5U5cNyD\", \"description\": \"Ban Moderation Tool: Chat, Voice, Server\", \"url\": \"https://thunderstore.io/c/v-rising/p/skytech6/CrimsonBanned/\", \"icon\": \"https://ccdn.thunderstore.io/live/repository/icons/skytech6-CrimsonBanned-2.1.1.png\", \"downloads\": 1288, \"categories\": \"Mods, 1.0 Update, Oakveil Update, Server\"}",
+      "pending": "{\"key\": \"skytech6-CrimsonBanned\", \"name\": \"CrimsonBanned\", \"owner\": \"skytech6\", \"version\": \"2.1.1\", \"created\": 1794091145.311186, \"website\": \"https://discord.gg/xzd5U5cNyD\", \"description\": \"Ban Moderation Tool: Chat, Voice, Server\", \"url\": \"https://thunderstore.io/c/v-rising/p/skytech6/CrimsonBanned/\", \"icon\": \"https://ccdn.thunderstore.io/live/repository/icons/skytech6-CrimsonBanned-2.1.1.png\", \"downloads\": 1289, \"categories\": \"Mods, 1.0 Update, Oakveil Update, Server\"}",
       "version": "2.1.1"
     },
     {
@@ -1829,7 +1829,7 @@
       "key": "skytech6-CrimsonDropRate",
       "last_sent": null,
       "newest": 1794088688.890723,
-      "pending": "{\"key\": \"skytech6-CrimsonDropRate\", \"name\": \"CrimsonDropRate\", \"owner\": \"skytech6\", \"version\": \"2.0.2\", \"created\": 1794088688.890723, \"website\": \"https://github.com/CrimsonMods/CrimsonDropRate/\", \"description\": \"Modifies the item group drop rate, not the item quantity drop\", \"url\": \"https://thunderstore.io/c/v-rising/p/skytech6/CrimsonDropRate/\", \"icon\": \"https://ccdn.thunderstore.io/live/repository/icons/skytech6-CrimsonDropRate-2.0.2.png\", \"downloads\": 3937, \"categories\": \"Mods, 1.0 Update, Oakveil Update, Server\"}",
+      "pending": "{\"key\": \"skytech6-CrimsonDropRate\", \"name\": \"CrimsonDropRate\", \"owner\": \"skytech6\", \"version\": \"2.0.2\", \"created\": 1794088688.890723, \"website\": \"https://github.com/CrimsonMods/CrimsonDropRate/\", \"description\": \"Modifies the item group drop rate, not the item quantity drop\", \"url\": \"https://thunderstore.io/c/v-rising/p/skytech6/CrimsonDropRate/\", \"icon\": \"https://ccdn.thunderstore.io/live/repository/icons/skytech6-CrimsonDropRate-2.0.2.png\", \"downloads\": 3939, \"categories\": \"Mods, 1.0 Update, Oakveil Update, Server\"}",
       "version": "2.0.2"
     },
     {
@@ -1850,7 +1850,7 @@
       "key": "skytech6-CrimsonFOV",
       "last_sent": null,
       "newest": 1794088027.262407,
-      "pending": "{\"key\": \"skytech6-CrimsonFOV\", \"name\": \"CrimsonFOV\", \"owner\": \"skytech6\", \"version\": \"1.0.2\", \"created\": 1794088027.262407, \"website\": \"https://discord.gg/xzd5U5cNyD\", \"description\": \"Modifies the client camera field of view\", \"url\": \"https://thunderstore.io/c/v-rising/p/skytech6/CrimsonFOV/\", \"icon\": \"https://ccdn.thunderstore.io/live/repository/icons/skytech6-CrimsonFOV-1.0.2.png\", \"downloads\": 6217, \"categories\": \"Oakveil Update, Mods, Client, 1.0 Update\"}",
+      "pending": "{\"key\": \"skytech6-CrimsonFOV\", \"name\": \"CrimsonFOV\", \"owner\": \"skytech6\", \"version\": \"1.0.2\", \"created\": 1794088027.262407, \"website\": \"https://discord.gg/xzd5U5cNyD\", \"description\": \"Modifies the client camera field of view\", \"url\": \"https://thunderstore.io/c/v-rising/p/skytech6/CrimsonFOV/\", \"icon\": \"https://ccdn.thunderstore.io/live/repository/icons/skytech6-CrimsonFOV-1.0.2.png\", \"downloads\": 6221, \"categories\": \"Oakveil Update, Mods, Client, 1.0 Update\"}",
       "version": "1.0.2"
     },
     {
@@ -2032,7 +2032,7 @@
       "key": "zeeCameLsnake-Solo_Pause",
       "last_sent": null,
       "newest": 1795450996.548689,
-      "pending": "{\"key\": \"zeeCameLsnake-Solo_Pause\", \"name\": \"Solo_Pause\", \"owner\": \"zeeCameLsnake\", \"version\": \"1.1.0\", \"created\": 1795450996.548689, \"website\": \"https://www.nexusmods.com/vrising/mods/56\", \"description\": \"Need a break? Just press ESC: the world pauses automatically while the menu is open and resumes when you close it. No more clicking Pause every time. For solo and local games.\", \"url\": \"https://thunderstore.io/c/v-rising/p/zeeCameLsnake/Solo_Pause/\", \"icon\": \"https://ccdn.thunderstore.io/live/repository/icons/zeeCameLsnake-Solo_Pause-1.1.0.png\", \"downloads\": 381, \"categories\": \"Oakveil Update, Mods, Client, 1.0 Update\"}",
+      "pending": "{\"key\": \"zeeCameLsnake-Solo_Pause\", \"name\": \"Solo_Pause\", \"owner\": \"zeeCameLsnake\", \"version\": \"1.1.0\", \"created\": 1795450996.548689, \"website\": \"https://www.nexusmods.com/vrising/mods/56\", \"description\": \"Need a break? Just press ESC: the world pauses automatically while the menu is open and resumes when you close it. No more clicking Pause every time. For solo and local games.\", \"url\": \"https://thunderstore.io/c/v-rising/p/zeeCameLsnake/Solo_Pause/\", \"icon\": \"https://ccdn.thunderstore.io/live/repository/icons/zeeCameLsnake-Solo_Pause-1.1.0.png\", \"downloads\": 382, \"categories\": \"Oakveil Update, Mods, Client, 1.0 Update\"}",
       "version": "1.1.0"
     },
     {
