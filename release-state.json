@@ -62,6 +62,13 @@
       "version": "1.1.0"
     },
     {
+      "key": "BLOODLUST-New_Year_Events",
+      "last_sent": null,
+      "newest": 1797794124.884112,
+      "pending": "{\"key\": \"BLOODLUST-New_Year_Events\", \"name\": \"New_Year_Events\", \"owner\": \"BLOODLUST\", \"version\": \"1.0.0\", \"created\": 1797794124.884112, \"website\": \"https://wargm.ru/server/81982\", \"description\": \"\\u041d\\u043e\\u0432\\u043e\\u0433\\u043e\\u0434\\u043d\\u0438\\u0435 \\u0441\\u043e\\u0431\\u044b\\u0442\\u0438\\u044f \\u0434\\u043b\\u044f V Rising: \\u0451\\u043b\\u043a\\u0430 \\u0441 \\u043f\\u043e\\u0434\\u0430\\u0440\\u043a\\u0430\\u043c\\u0438 \\u0422\\u0430\\u0439\\u043d\\u043e\\u0433\\u043e \\u0421\\u0430\\u043d\\u0442\\u044b \\u0438 \\u00ab\\u041c\\u043e\\u0440\\u043e\\u0437\\u043d\\u044b\\u0435 \\u0441\\u0430\\u043b\\u043e\\u0447\\u043a\\u0438\\u00bb \\u0441 \\u0440\\u0430\\u0443\\u043d\\u0434\\u0430\\u043c\\u0438 \\u0438 \\u0442\\u0430\\u0431\\u043b\\u0438\\u0446\\u0435\\u0439 \\u043b\\u0438\\u0434\\u0435\\u0440\\u043e\\u0432.\", \"url\": \"https://thunderstore.io/c/v-rising/p/BLOODLUST/New_Year_Events/\", \"icon\": \"https://ccdn.thunderstore.io/live/repository/icons/BLOODLUST-New_Year_Events-1.0.0.png\", \"downloads\": 0, \"categories\": \"Mods, Server\"}",
+      "version": "1.0.0"
+    },
+    {
       "key": "BLOODLUST-NpcSpawner",
       "last_sent": 1795031424.3086514,
       "newest": 1795027326.29883,
@@ -99,9 +106,9 @@
     {
       "key": "BloodWrath-BloodcraftStatPlanner",
       "last_sent": null,
-      "newest": 1797791325.914264,
-      "pending": "{\"key\": \"BloodWrath-BloodcraftStatPlanner\", \"name\": \"BloodcraftStatPlanner\", \"owner\": \"BloodWrath\", \"version\": \"0.18.0\", \"created\": 1797791325.914264, \"website\": \"https://discord.gg/bloodwrath\", \"description\": \"Blood Wrath client UI for Bloodcraft progression, Clan Territory Outposts, Expanded Alchemy brews, Class & Prestige Talent Trees, familiar talents & battles, bounties, caravans, and Vampire Town stalls.\", \"url\": \"https://thunderstore.io/c/v-rising/p/BloodWrath/BloodcraftStatPlanner/\", \"icon\": \"https://ccdn.thunderstore.io/live/repository/icons/BloodWrath-BloodcraftStatPlanner-0.18.0.png\", \"downloads\": 59, \"categories\": \"\"}",
-      "version": "0.18.0"
+      "newest": 1797794232.424468,
+      "pending": "{\"key\": \"BloodWrath-BloodcraftStatPlanner\", \"name\": \"BloodcraftStatPlanner\", \"owner\": \"BloodWrath\", \"version\": \"0.18.1\", \"created\": 1797794232.424468, \"website\": \"https://discord.gg/bloodwrath\", \"description\": \"Blood Wrath client UI for Bloodcraft progression, Clan Territory Outposts, Expanded Alchemy brews, Class & Prestige Talent Trees, familiar talents & battles, bounties, caravans, and Vampire Town stalls.\", \"url\": \"https://thunderstore.io/c/v-rising/p/BloodWrath/BloodcraftStatPlanner/\", \"icon\": \"https://ccdn.thunderstore.io/live/repository/icons/BloodWrath-BloodcraftStatPlanner-0.18.1.png\", \"downloads\": 61, \"categories\": \"\"}",
+      "version": "0.18.1"
     },
     {
       "key": "BloodyMary-BloodyNotify",
@@ -485,7 +492,7 @@
       "key": "KebunCrom-KebunUI",
       "last_sent": null,
       "newest": 1795051119.273088,
-      "pending": "{\"key\": \"KebunCrom-KebunUI\", \"name\": \"KebunUI\", \"owner\": \"KebunCrom\", \"version\": \"1.0.1\", \"created\": 1795051119.273088, \"website\": \"\", \"description\": \"Bloodcraft client UI. Full features on the Kebun Crom server; basic mode (Eclipse sync) on any other Bloodcraft server.\", \"url\": \"https://thunderstore.io/c/v-rising/p/KebunCrom/KebunUI/\", \"icon\": \"https://ccdn.thunderstore.io/live/repository/icons/KebunCrom-KebunUI-1.0.1.png\", \"downloads\": 591, \"categories\": \"Client\"}",
+      "pending": "{\"key\": \"KebunCrom-KebunUI\", \"name\": \"KebunUI\", \"owner\": \"KebunCrom\", \"version\": \"1.0.1\", \"created\": 1795051119.273088, \"website\": \"\", \"description\": \"Bloodcraft client UI. Full features on the Kebun Crom server; basic mode (Eclipse sync) on any other Bloodcraft server.\", \"url\": \"https://thunderstore.io/c/v-rising/p/KebunCrom/KebunUI/\", \"icon\": \"https://ccdn.thunderstore.io/live/repository/icons/KebunCrom-KebunUI-1.0.1.png\", \"downloads\": 592, \"categories\": \"Client\"}",
       "version": "1.0.1"
     },
     {
@@ -947,7 +954,7 @@
       "key": "Tchernobill-Dracula_Training_Room",
       "last_sent": null,
       "newest": 1792480516.43586,
-      "pending": "{\"key\": \"Tchernobill-Dracula_Training_Room\", \"name\": \"Dracula_Training_Room\", \"owner\": \"Tchernobill\", \"version\": \"1.1.0\", \"created\": 1792480516.43586, \"website\": \"https://www.youtube.com/watch?v=DQgFOGBGl_8\", \"description\": \"Start on Dracula's balcony, select your build, jump in, die, repeat. A portal also takes you to Solarus, Adam, Megara or Talzur.\", \"url\": \"https://thunderstore.io/c/v-rising/p/Tchernobill/Dracula_Training_Room/\", \"icon\": \"https://ccdn.thunderstore.io/live/repository/icons/Tchernobill-Dracula_Training_Room-1.1.0.png\", \"downloads\": 182, \"categories\": \"Client, Server\"}",
+      "pending": "{\"key\": \"Tchernobill-Dracula_Training_Room\", \"name\": \"Dracula_Training_Room\", \"owner\": \"Tchernobill\", \"version\": \"1.1.0\", \"created\": 1792480516.43586, \"website\": \"https://www.youtube.com/watch?v=DQgFOGBGl_8\", \"description\": \"Start on Dracula's balcony, select your build, jump in, die, repeat. A portal also takes you to Solarus, Adam, Megara or Talzur.\", \"url\": \"https://thunderstore.io/c/v-rising/p/Tchernobill/Dracula_Training_Room/\", \"icon\": \"https://ccdn.thunderstore.io/live/repository/icons/Tchernobill-Dracula_Training_Room-1.1.0.png\", \"downloads\": 184, \"categories\": \"Client, Server\"}",
       "version": "1.1.0"
     },
     {
@@ -1031,7 +1038,7 @@
       "key": "Tomato144-PVESieges",
       "last_sent": null,
       "newest": 1793804265.00728,
-      "pending": "{\"key\": \"Tomato144-PVESieges\", \"name\": \"PVESieges\", \"owner\": \"Tomato144\", \"version\": \"1.0.363\", \"created\": 1793804265.00728, \"website\": \"\", \"description\": \"PvE castle sieges: bandits, militia, the Legion and more raid your castle in waves. Sappers bomb your gates, Raid Captains lead the charge, V Blood kills bring revenge raids. Win for loot.\", \"url\": \"https://thunderstore.io/c/v-rising/p/Tomato144/PVESieges/\", \"icon\": \"https://ccdn.thunderstore.io/live/repository/icons/Tomato144-PVESieges-1.0.363.png\", \"downloads\": 2123, \"categories\": \"Mods, Server\"}",
+      "pending": "{\"key\": \"Tomato144-PVESieges\", \"name\": \"PVESieges\", \"owner\": \"Tomato144\", \"version\": \"1.0.363\", \"created\": 1793804265.00728, \"website\": \"\", \"description\": \"PvE castle sieges: bandits, militia, the Legion and more raid your castle in waves. Sappers bomb your gates, Raid Captains lead the charge, V Blood kills bring revenge raids. Win for loot.\", \"url\": \"https://thunderstore.io/c/v-rising/p/Tomato144/PVESieges/\", \"icon\": \"https://ccdn.thunderstore.io/live/repository/icons/Tomato144-PVESieges-1.0.363.png\", \"downloads\": 2152, \"categories\": \"Mods, Server\"}",
       "version": "1.0.363"
     },
     {
@@ -1437,7 +1444,7 @@
       "key": "ebkr-r2modman",
       "last_sent": null,
       "newest": 1797219729.858841,
-      "pending": "{\"key\": \"ebkr-r2modman\", \"name\": \"r2modman\", \"owner\": \"ebkr\", \"version\": \"3.2.22\", \"created\": 1797219729.858841, \"website\": \"https://github.com/ebkr/r2modmanPlus\", \"description\": \"A simple and easy to use mod manager for many games using Thunderstore\", \"url\": \"https://thunderstore.io/c/v-rising/p/ebkr/r2modman/\", \"icon\": \"https://ccdn.thunderstore.io/live/repository/icons/ebkr-r2modman-3.2.22.png\", \"downloads\": 10996628, \"categories\": \"1.0 Update, Gloomrot Update\"}",
+      "pending": "{\"key\": \"ebkr-r2modman\", \"name\": \"r2modman\", \"owner\": \"ebkr\", \"version\": \"3.2.22\", \"created\": 1797219729.858841, \"website\": \"https://github.com/ebkr/r2modmanPlus\", \"description\": \"A simple and easy to use mod manager for many games using Thunderstore\", \"url\": \"https://thunderstore.io/c/v-rising/p/ebkr/r2modman/\", \"icon\": \"https://ccdn.thunderstore.io/live/repository/icons/ebkr-r2modman-3.2.22.png\", \"downloads\": 10996894, \"categories\": \"1.0 Update, Gloomrot Update\"}",
       "version": "3.2.22"
     },
     {
@@ -1549,14 +1556,14 @@
       "key": "itamjura-Armory",
       "last_sent": null,
       "newest": 1796639508.36302,
-      "pending": "{\"key\": \"itamjura-Armory\", \"name\": \"Armory\", \"owner\": \"itamjura\", \"version\": \"0.2.1\", \"created\": 1796639508.36302, \"website\": \"https://gitlab.com/vrisingmods/armory\", \"description\": \"Framework for custom V Rising weapons and armor with their own 3D models, icons, names, stats and recipes. Content comes as data packs (JSON + asset bundle). Install on server and every client.\", \"url\": \"https://thunderstore.io/c/v-rising/p/itamjura/Armory/\", \"icon\": \"https://ccdn.thunderstore.io/live/repository/icons/itamjura-Armory-0.2.1.png\", \"downloads\": 163, \"categories\": \"Oakveil Update, 1.0 Update, Client, Server, Mods, Gloomrot Update, Tools\"}",
+      "pending": "{\"key\": \"itamjura-Armory\", \"name\": \"Armory\", \"owner\": \"itamjura\", \"version\": \"0.2.1\", \"created\": 1796639508.36302, \"website\": \"https://gitlab.com/vrisingmods/armory\", \"description\": \"Framework for custom V Rising weapons and armor with their own 3D models, icons, names, stats and recipes. Content comes as data packs (JSON + asset bundle). Install on server and every client.\", \"url\": \"https://thunderstore.io/c/v-rising/p/itamjura/Armory/\", \"icon\": \"https://ccdn.thunderstore.io/live/repository/icons/itamjura-Armory-0.2.1.png\", \"downloads\": 164, \"categories\": \"Oakveil Update, 1.0 Update, Client, Server, Mods, Gloomrot Update, Tools\"}",
       "version": "0.2.1"
     },
     {
       "key": "itamjura-CrimsonArsenal",
       "last_sent": null,
       "newest": 1796639443.929472,
-      "pending": "{\"key\": \"itamjura-CrimsonArsenal\", \"name\": \"CrimsonArsenal\", \"owner\": \"itamjura\", \"version\": \"0.1.0\", \"created\": 1796639443.929472, \"website\": \"https://gitlab.com/vrisingmods/armory.crimsonarsenal\", \"description\": \"Eight new weapons for V Rising, one per melee type, with their own models, icons and names. Craftable at the Anvil. A content pack for the Armory framework, install on server and every client.\", \"url\": \"https://thunderstore.io/c/v-rising/p/itamjura/CrimsonArsenal/\", \"icon\": \"https://ccdn.thunderstore.io/live/repository/icons/itamjura-CrimsonArsenal-0.1.0.png\", \"downloads\": 125, \"categories\": \"Oakveil Update, 1.0 Update, Client, Server, Mods, Gloomrot Update\"}",
+      "pending": "{\"key\": \"itamjura-CrimsonArsenal\", \"name\": \"CrimsonArsenal\", \"owner\": \"itamjura\", \"version\": \"0.1.0\", \"created\": 1796639443.929472, \"website\": \"https://gitlab.com/vrisingmods/armory.crimsonarsenal\", \"description\": \"Eight new weapons for V Rising, one per melee type, with their own models, icons and names. Craftable at the Anvil. A content pack for the Armory framework, install on server and every client.\", \"url\": \"https://thunderstore.io/c/v-rising/p/itamjura/CrimsonArsenal/\", \"icon\": \"https://ccdn.thunderstore.io/live/repository/icons/itamjura-CrimsonArsenal-0.1.0.png\", \"downloads\": 126, \"categories\": \"Oakveil Update, 1.0 Update, Client, Server, Mods, Gloomrot Update\"}",
       "version": "0.1.0"
     },
     {
@@ -1787,7 +1794,7 @@
       "key": "skytech6-AutoBrazier",
       "last_sent": null,
       "newest": 1794089495.752656,
-      "pending": "{\"key\": \"skytech6-AutoBrazier\", \"name\": \"AutoBrazier\", \"owner\": \"skytech6\", \"version\": \"2.0.2\", \"created\": 1794089495.752656, \"website\": \"https://discord.gg/xzd5U5cNyD\", \"description\": \"Customize the functionality of the brazier\", \"url\": \"https://thunderstore.io/c/v-rising/p/skytech6/AutoBrazier/\", \"icon\": \"https://ccdn.thunderstore.io/live/repository/icons/skytech6-AutoBrazier-2.0.2.png\", \"downloads\": 16642, \"categories\": \"Mods, 1.0 Update, Oakveil Update, Server\"}",
+      "pending": "{\"key\": \"skytech6-AutoBrazier\", \"name\": \"AutoBrazier\", \"owner\": \"skytech6\", \"version\": \"2.0.2\", \"created\": 1794089495.752656, \"website\": \"https://discord.gg/xzd5U5cNyD\", \"description\": \"Customize the functionality of the brazier\", \"url\": \"https://thunderstore.io/c/v-rising/p/skytech6/AutoBrazier/\", \"icon\": \"https://ccdn.thunderstore.io/live/repository/icons/skytech6-AutoBrazier-2.0.2.png\", \"downloads\": 16644, \"categories\": \"Mods, 1.0 Update, Oakveil Update, Server\"}",
       "version": "2.0.2"
     },
     {
@@ -1843,7 +1850,7 @@
       "key": "skytech6-CrimsonFAQ",
       "last_sent": null,
       "newest": 1794090605.7197,
-      "pending": "{\"key\": \"skytech6-CrimsonFAQ\", \"name\": \"CrimsonFAQ\", \"owner\": \"skytech6\", \"version\": \"2.1.1\", \"created\": 1794090605.7197, \"website\": \"https://github.com/CrimsonMods/CrimsonFAQ/\", \"description\": \"AutoResponse System\", \"url\": \"https://thunderstore.io/c/v-rising/p/skytech6/CrimsonFAQ/\", \"icon\": \"https://ccdn.thunderstore.io/live/repository/icons/skytech6-CrimsonFAQ-2.1.1.png\", \"downloads\": 1787, \"categories\": \"Mods, 1.0 Update, Oakveil Update, Server\"}",
+      "pending": "{\"key\": \"skytech6-CrimsonFAQ\", \"name\": \"CrimsonFAQ\", \"owner\": \"skytech6\", \"version\": \"2.1.1\", \"created\": 1794090605.7197, \"website\": \"https://github.com/CrimsonMods/CrimsonFAQ/\", \"description\": \"AutoResponse System\", \"url\": \"https://thunderstore.io/c/v-rising/p/skytech6/CrimsonFAQ/\", \"icon\": \"https://ccdn.thunderstore.io/live/repository/icons/skytech6-CrimsonFAQ-2.1.1.png\", \"downloads\": 1788, \"categories\": \"Mods, 1.0 Update, Oakveil Update, Server\"}",
       "version": "2.1.1"
     },
     {
@@ -1864,7 +1871,7 @@
       "key": "skytech6-CrimsonHunt",
       "last_sent": null,
       "newest": 1794093416.905215,
-      "pending": "{\"key\": \"skytech6-CrimsonHunt\", \"name\": \"CrimsonHunt\", \"owner\": \"skytech6\", \"version\": \"1.0.3\", \"created\": 1794093416.905215, \"website\": \"https://discord.gg/xzd5U5cNyD\", \"description\": \"Create battle-pass like rewards for V Blood hunting\", \"url\": \"https://thunderstore.io/c/v-rising/p/skytech6/CrimsonHunt/\", \"icon\": \"https://ccdn.thunderstore.io/live/repository/icons/skytech6-CrimsonHunt-1.0.3.png\", \"downloads\": 4276, \"categories\": \"Mods, 1.0 Update, Oakveil Update, Server\"}",
+      "pending": "{\"key\": \"skytech6-CrimsonHunt\", \"name\": \"CrimsonHunt\", \"owner\": \"skytech6\", \"version\": \"1.0.3\", \"created\": 1794093416.905215, \"website\": \"https://discord.gg/xzd5U5cNyD\", \"description\": \"Create battle-pass like rewards for V Blood hunting\", \"url\": \"https://thunderstore.io/c/v-rising/p/skytech6/CrimsonHunt/\", \"icon\": \"https://ccdn.thunderstore.io/live/repository/icons/skytech6-CrimsonHunt-1.0.3.png\", \"downloads\": 4277, \"categories\": \"Mods, 1.0 Update, Oakveil Update, Server\"}",
       "version": "1.0.3"
     },
     {
@@ -1878,35 +1885,35 @@
       "key": "skytech6-CrimsonKey",
       "last_sent": null,
       "newest": 1794093509.150588,
-      "pending": "{\"key\": \"skytech6-CrimsonKey\", \"name\": \"CrimsonKey\", \"owner\": \"skytech6\", \"version\": \"1.0.4\", \"created\": 1794093509.150588, \"website\": \"https://discord.gg/xzd5U5cNyD\", \"description\": \"Real-time Advanced Server Whitelist Manager\", \"url\": \"https://thunderstore.io/c/v-rising/p/skytech6/CrimsonKey/\", \"icon\": \"https://ccdn.thunderstore.io/live/repository/icons/skytech6-CrimsonKey-1.0.4.png\", \"downloads\": 968, \"categories\": \"Mods, Oakveil Update, Server\"}",
+      "pending": "{\"key\": \"skytech6-CrimsonKey\", \"name\": \"CrimsonKey\", \"owner\": \"skytech6\", \"version\": \"1.0.4\", \"created\": 1794093509.150588, \"website\": \"https://discord.gg/xzd5U5cNyD\", \"description\": \"Real-time Advanced Server Whitelist Manager\", \"url\": \"https://thunderstore.io/c/v-rising/p/skytech6/CrimsonKey/\", \"icon\": \"https://ccdn.thunderstore.io/live/repository/icons/skytech6-CrimsonKey-1.0.4.png\", \"downloads\": 973, \"categories\": \"Mods, Oakveil Update, Server\"}",
       "version": "1.0.4"
     },
     {
       "key": "skytech6-CrimsonKiller",
       "last_sent": null,
       "newest": 1794092237.671749,
-      "pending": "{\"key\": \"skytech6-CrimsonKiller\", \"name\": \"CrimsonKiller\", \"owner\": \"skytech6\", \"version\": \"1.2.2\", \"created\": 1794092237.671749, \"website\": \"https://discord.gg/xzd5U5cNyD\", \"description\": \"The Most Customizable PvP & PvE Kill Feed!\", \"url\": \"https://thunderstore.io/c/v-rising/p/skytech6/CrimsonKiller/\", \"icon\": \"https://ccdn.thunderstore.io/live/repository/icons/skytech6-CrimsonKiller-1.2.2.png\", \"downloads\": 1520, \"categories\": \"Mods, Oakveil Update, Server\"}",
+      "pending": "{\"key\": \"skytech6-CrimsonKiller\", \"name\": \"CrimsonKiller\", \"owner\": \"skytech6\", \"version\": \"1.2.2\", \"created\": 1794092237.671749, \"website\": \"https://discord.gg/xzd5U5cNyD\", \"description\": \"The Most Customizable PvP & PvE Kill Feed!\", \"url\": \"https://thunderstore.io/c/v-rising/p/skytech6/CrimsonKiller/\", \"icon\": \"https://ccdn.thunderstore.io/live/repository/icons/skytech6-CrimsonKiller-1.2.2.png\", \"downloads\": 1526, \"categories\": \"Mods, Oakveil Update, Server\"}",
       "version": "1.2.2"
     },
     {
       "key": "skytech6-CrimsonLog",
       "last_sent": null,
       "newest": 1794093022.600185,
-      "pending": "{\"key\": \"skytech6-CrimsonLog\", \"name\": \"CrimsonLog\", \"owner\": \"skytech6\", \"version\": \"1.5.1\", \"created\": 1794093022.600185, \"website\": \"https://discord.gg/xzd5U5cNyD\", \"description\": \"Logging for Moderation\", \"url\": \"https://thunderstore.io/c/v-rising/p/skytech6/CrimsonLog/\", \"icon\": \"https://ccdn.thunderstore.io/live/repository/icons/skytech6-CrimsonLog-1.5.1.png\", \"downloads\": 2836, \"categories\": \"Mods, 1.0 Update, Oakveil Update, Server\"}",
+      "pending": "{\"key\": \"skytech6-CrimsonLog\", \"name\": \"CrimsonLog\", \"owner\": \"skytech6\", \"version\": \"1.5.1\", \"created\": 1794093022.600185, \"website\": \"https://discord.gg/xzd5U5cNyD\", \"description\": \"Logging for Moderation\", \"url\": \"https://thunderstore.io/c/v-rising/p/skytech6/CrimsonLog/\", \"icon\": \"https://ccdn.thunderstore.io/live/repository/icons/skytech6-CrimsonLog-1.5.1.png\", \"downloads\": 2848, \"categories\": \"Mods, 1.0 Update, Oakveil Update, Server\"}",
       "version": "1.5.1"
     },
     {
       "key": "skytech6-CrimsonMoon",
       "last_sent": null,
       "newest": 1794091874.911258,
-      "pending": "{\"key\": \"skytech6-CrimsonMoon\", \"name\": \"CrimsonMoon\", \"owner\": \"skytech6\", \"version\": \"1.0.4\", \"created\": 1794091874.911258, \"website\": \"https://discord.gg/xzd5U5cNyD\", \"description\": \"A sacrificial alter to praise the moon! Honor it in return for a blood moon!\", \"url\": \"https://thunderstore.io/c/v-rising/p/skytech6/CrimsonMoon/\", \"icon\": \"https://ccdn.thunderstore.io/live/repository/icons/skytech6-CrimsonMoon-1.0.4.png\", \"downloads\": 6512, \"categories\": \"Mods, 1.0 Update, Oakveil Update, Server\"}",
+      "pending": "{\"key\": \"skytech6-CrimsonMoon\", \"name\": \"CrimsonMoon\", \"owner\": \"skytech6\", \"version\": \"1.0.4\", \"created\": 1794091874.911258, \"website\": \"https://discord.gg/xzd5U5cNyD\", \"description\": \"A sacrificial alter to praise the moon! Honor it in return for a blood moon!\", \"url\": \"https://thunderstore.io/c/v-rising/p/skytech6/CrimsonMoon/\", \"icon\": \"https://ccdn.thunderstore.io/live/repository/icons/skytech6-CrimsonMoon-1.0.4.png\", \"downloads\": 6513, \"categories\": \"Mods, 1.0 Update, Oakveil Update, Server\"}",
       "version": "1.0.4"
     },
     {
       "key": "skytech6-CrimsonQuest",
       "last_sent": null,
       "newest": 1794089816.948807,
-      "pending": "{\"key\": \"skytech6-CrimsonQuest\", \"name\": \"CrimsonQuest\", \"owner\": \"skytech6\", \"version\": \"1.0.1\", \"created\": 1794089816.948807, \"website\": \"https://github.com/CrimsonMods/CrimsonQuest/\", \"description\": \"Questing System\", \"url\": \"https://thunderstore.io/c/v-rising/p/skytech6/CrimsonQuest/\", \"icon\": \"https://ccdn.thunderstore.io/live/repository/icons/skytech6-CrimsonQuest-1.0.1.png\", \"downloads\": 2871, \"categories\": \"Mods, 1.0 Update, Oakveil Update, Server\"}",
+      "pending": "{\"key\": \"skytech6-CrimsonQuest\", \"name\": \"CrimsonQuest\", \"owner\": \"skytech6\", \"version\": \"1.0.1\", \"created\": 1794089816.948807, \"website\": \"https://github.com/CrimsonMods/CrimsonQuest/\", \"description\": \"Questing System\", \"url\": \"https://thunderstore.io/c/v-rising/p/skytech6/CrimsonQuest/\", \"icon\": \"https://ccdn.thunderstore.io/live/repository/icons/skytech6-CrimsonQuest-1.0.1.png\", \"downloads\": 2872, \"categories\": \"Mods, 1.0 Update, Oakveil Update, Server\"}",
       "version": "1.0.1"
     },
     {
@@ -1941,7 +1948,7 @@
       "key": "skytech6-CrimsonUtility",
       "last_sent": null,
       "newest": 1794149330.5187,
-      "pending": "{\"key\": \"skytech6-CrimsonUtility\", \"name\": \"CrimsonUtility\", \"owner\": \"skytech6\", \"version\": \"0.1.4\", \"created\": 1794149330.5187, \"website\": \"https://discord.gg/xzd5U5cNyD\", \"description\": \"Server admin tools for raids, castles, player activity, teleportation, and crafting restrictions.\", \"url\": \"https://thunderstore.io/c/v-rising/p/skytech6/CrimsonUtility/\", \"icon\": \"https://ccdn.thunderstore.io/live/repository/icons/skytech6-CrimsonUtility-0.1.4.png\", \"downloads\": 142, \"categories\": \"Mods, Oakveil Update, Server\"}",
+      "pending": "{\"key\": \"skytech6-CrimsonUtility\", \"name\": \"CrimsonUtility\", \"owner\": \"skytech6\", \"version\": \"0.1.4\", \"created\": 1794149330.5187, \"website\": \"https://discord.gg/xzd5U5cNyD\", \"description\": \"Server admin tools for raids, castles, player activity, teleportation, and crafting restrictions.\", \"url\": \"https://thunderstore.io/c/v-rising/p/skytech6/CrimsonUtility/\", \"icon\": \"https://ccdn.thunderstore.io/live/repository/icons/skytech6-CrimsonUtility-0.1.4.png\", \"downloads\": 143, \"categories\": \"Mods, Oakveil Update, Server\"}",
       "version": "0.1.4"
     },
     {
@@ -1976,7 +1983,7 @@
       "key": "skytech6-VAMP",
       "last_sent": null,
       "newest": 1794083118.843231,
-      "pending": "{\"key\": \"skytech6-VAMP\", \"name\": \"VAMP\", \"owner\": \"skytech6\", \"version\": \"2.0.0\", \"created\": 1794083118.843231, \"website\": \"https://vrising.wiki/\", \"description\": \"V Rising API Modding Platform\", \"url\": \"https://thunderstore.io/c/v-rising/p/skytech6/VAMP/\", \"icon\": \"https://ccdn.thunderstore.io/live/repository/icons/skytech6-VAMP-2.0.0.png\", \"downloads\": 18606, \"categories\": \"Mods, Oakveil Update, Server\"}",
+      "pending": "{\"key\": \"skytech6-VAMP\", \"name\": \"VAMP\", \"owner\": \"skytech6\", \"version\": \"2.0.0\", \"created\": 1794083118.843231, \"website\": \"https://vrising.wiki/\", \"description\": \"V Rising API Modding Platform\", \"url\": \"https://thunderstore.io/c/v-rising/p/skytech6/VAMP/\", \"icon\": \"https://ccdn.thunderstore.io/live/repository/icons/skytech6-VAMP-2.0.0.png\", \"downloads\": 18610, \"categories\": \"Mods, Oakveil Update, Server\"}",
       "version": "2.0.0"
     },
     {
@@ -2004,7 +2011,7 @@
       "key": "zeeCameLsnake-Castle_Freedom",
       "last_sent": null,
       "newest": 1795473987.802424,
-      "pending": "{\"key\": \"zeeCameLsnake-Castle_Freedom\", \"name\": \"Castle_Freedom\", \"owner\": \"zeeCameLsnake\", \"version\": \"1.0.0\", \"created\": 1795473987.802424, \"website\": \"https://www.nexusmods.com/vrising/mods/62\", \"description\": \"Keep all speed and matching-floor bonuses for castle structures without roofs or enclosed box rooms! Touching a single matching tile is enough, so you can place castle-wide Treasury chests right beside your stations.\", \"url\": \"https://thunderstore.io/c/v-rising/p/zeeCameLsnake/Castle_Freedom/\", \"icon\": \"https://ccdn.thunderstore.io/live/repository/icons/zeeCameLsnake-Castle_Freedom-1.0.0.png\", \"downloads\": 169, \"categories\": \"Oakveil Update, Mods, Client, Server\"}",
+      "pending": "{\"key\": \"zeeCameLsnake-Castle_Freedom\", \"name\": \"Castle_Freedom\", \"owner\": \"zeeCameLsnake\", \"version\": \"1.0.0\", \"created\": 1795473987.802424, \"website\": \"https://www.nexusmods.com/vrising/mods/62\", \"description\": \"Keep all speed and matching-floor bonuses for castle structures without roofs or enclosed box rooms! Touching a single matching tile is enough, so you can place castle-wide Treasury chests right beside your stations.\", \"url\": \"https://thunderstore.io/c/v-rising/p/zeeCameLsnake/Castle_Freedom/\", \"icon\": \"https://ccdn.thunderstore.io/live/repository/icons/zeeCameLsnake-Castle_Freedom-1.0.0.png\", \"downloads\": 170, \"categories\": \"Oakveil Update, Mods, Client, Server\"}",
       "version": "1.0.0"
     },
     {
@@ -2039,7 +2046,7 @@
       "key": "zeeCameLsnake-V_Blood_Tracker",
       "last_sent": null,
       "newest": 1795824985.402939,
-      "pending": "{\"key\": \"zeeCameLsnake-V_Blood_Tracker\", \"name\": \"V_Blood_Tracker\", \"owner\": \"zeeCameLsnake\", \"version\": \"1.1.0\", \"created\": 1795824985.402939, \"website\": \"https://www.nexusmods.com/vrising/mods/50\", \"description\": \"Shows the live direction and distance in meters to the tracked V Blood in the HUD tracking line, and lets you choose how often the blood trail appears.\", \"url\": \"https://thunderstore.io/c/v-rising/p/zeeCameLsnake/V_Blood_Tracker/\", \"icon\": \"https://ccdn.thunderstore.io/live/repository/icons/zeeCameLsnake-V_Blood_Tracker-1.1.0.png\", \"downloads\": 704, \"categories\": \"Oakveil Update, Mods, Client\"}",
+      "pending": "{\"key\": \"zeeCameLsnake-V_Blood_Tracker\", \"name\": \"V_Blood_Tracker\", \"owner\": \"zeeCameLsnake\", \"version\": \"1.1.0\", \"created\": 1795824985.402939, \"website\": \"https://www.nexusmods.com/vrising/mods/50\", \"description\": \"Shows the live direction and distance in meters to the tracked V Blood in the HUD tracking line, and lets you choose how often the blood trail appears.\", \"url\": \"https://thunderstore.io/c/v-rising/p/zeeCameLsnake/V_Blood_Tracker/\", \"icon\": \"https://ccdn.thunderstore.io/live/repository/icons/zeeCameLsnake-V_Blood_Tracker-1.1.0.png\", \"downloads\": 705, \"categories\": \"Oakveil Update, Mods, Client\"}",
       "version": "1.1.0"
     },
     {
