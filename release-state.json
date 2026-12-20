@@ -100,7 +100,7 @@
       "key": "BloodWrath-BloodcraftStatPlanner",
       "last_sent": null,
       "newest": 1797688257.568015,
-      "pending": "{\"key\": \"BloodWrath-BloodcraftStatPlanner\", \"name\": \"BloodcraftStatPlanner\", \"owner\": \"BloodWrath\", \"version\": \"0.16.0\", \"created\": 1797688257.568015, \"website\": \"https://discord.gg/bloodwrath\", \"description\": \"Blood Wrath client UI for Bloodcraft progression, Class & Prestige Talent Trees, familiar talents & battles, bounties, caravans, and Vampire Town stalls.\", \"url\": \"https://thunderstore.io/c/v-rising/p/BloodWrath/BloodcraftStatPlanner/\", \"icon\": \"https://ccdn.thunderstore.io/live/repository/icons/BloodWrath-BloodcraftStatPlanner-0.16.0.png\", \"downloads\": 55, \"categories\": \"\"}",
+      "pending": "{\"key\": \"BloodWrath-BloodcraftStatPlanner\", \"name\": \"BloodcraftStatPlanner\", \"owner\": \"BloodWrath\", \"version\": \"0.16.0\", \"created\": 1797688257.568015, \"website\": \"https://discord.gg/bloodwrath\", \"description\": \"Blood Wrath client UI for Bloodcraft progression, Class & Prestige Talent Trees, familiar talents & battles, bounties, caravans, and Vampire Town stalls.\", \"url\": \"https://thunderstore.io/c/v-rising/p/BloodWrath/BloodcraftStatPlanner/\", \"icon\": \"https://ccdn.thunderstore.io/live/repository/icons/BloodWrath-BloodcraftStatPlanner-0.16.0.png\", \"downloads\": 54, \"categories\": \"\"}",
       "version": "0.16.0"
     },
     {
@@ -576,7 +576,7 @@
       "key": "Loto-Grimoire",
       "last_sent": null,
       "newest": 1794073297.027175,
-      "pending": "{\"key\": \"Loto-Grimoire\", \"name\": \"Grimoire\", \"owner\": \"Loto\", \"version\": \"2.42.185\", \"created\": 1794073297.027175, \"website\": \"\", \"description\": \"Client-side interface for Reliquary, Voidfall, and PerkShop on compatible V Rising servers.\", \"url\": \"https://thunderstore.io/c/v-rising/p/Loto/Grimoire/\", \"icon\": \"https://ccdn.thunderstore.io/live/repository/icons/Loto-Grimoire-2.42.185.png\", \"downloads\": 6333, \"categories\": \"Oakveil Update\"}",
+      "pending": "{\"key\": \"Loto-Grimoire\", \"name\": \"Grimoire\", \"owner\": \"Loto\", \"version\": \"2.42.185\", \"created\": 1794073297.027175, \"website\": \"\", \"description\": \"Client-side interface for Reliquary, Voidfall, and PerkShop on compatible V Rising servers.\", \"url\": \"https://thunderstore.io/c/v-rising/p/Loto/Grimoire/\", \"icon\": \"https://ccdn.thunderstore.io/live/repository/icons/Loto-Grimoire-2.42.185.png\", \"downloads\": 6332, \"categories\": \"Oakveil Update\"}",
       "version": "2.42.185"
     },
     {
@@ -1031,7 +1031,7 @@
       "key": "Tomato144-PVESieges",
       "last_sent": null,
       "newest": 1793804265.00728,
-      "pending": "{\"key\": \"Tomato144-PVESieges\", \"name\": \"PVESieges\", \"owner\": \"Tomato144\", \"version\": \"1.0.363\", \"created\": 1793804265.00728, \"website\": \"\", \"description\": \"PvE castle sieges: bandits, militia, the Legion and more raid your castle in waves. Sappers bomb your gates, Raid Captains lead the charge, V Blood kills bring revenge raids. Win for loot.\", \"url\": \"https://thunderstore.io/c/v-rising/p/Tomato144/PVESieges/\", \"icon\": \"https://ccdn.thunderstore.io/live/repository/icons/Tomato144-PVESieges-1.0.363.png\", \"downloads\": 2122, \"categories\": \"Mods, Server\"}",
+      "pending": "{\"key\": \"Tomato144-PVESieges\", \"name\": \"PVESieges\", \"owner\": \"Tomato144\", \"version\": \"1.0.363\", \"created\": 1793804265.00728, \"website\": \"\", \"description\": \"PvE castle sieges: bandits, militia, the Legion and more raid your castle in waves. Sappers bomb your gates, Raid Captains lead the charge, V Blood kills bring revenge raids. Win for loot.\", \"url\": \"https://thunderstore.io/c/v-rising/p/Tomato144/PVESieges/\", \"icon\": \"https://ccdn.thunderstore.io/live/repository/icons/Tomato144-PVESieges-1.0.363.png\", \"downloads\": 2121, \"categories\": \"Mods, Server\"}",
       "version": "1.0.363"
     },
     {
@@ -1437,7 +1437,7 @@
       "key": "ebkr-r2modman",
       "last_sent": null,
       "newest": 1797219729.858841,
-      "pending": "{\"key\": \"ebkr-r2modman\", \"name\": \"r2modman\", \"owner\": \"ebkr\", \"version\": \"3.2.22\", \"created\": 1797219729.858841, \"website\": \"https://github.com/ebkr/r2modmanPlus\", \"description\": \"A simple and easy to use mod manager for many games using Thunderstore\", \"url\": \"https://thunderstore.io/c/v-rising/p/ebkr/r2modman/\", \"icon\": \"https://ccdn.thunderstore.io/live/repository/icons/ebkr-r2modman-3.2.22.png\", \"downloads\": 10994453, \"categories\": \"1.0 Update, Gloomrot Update\"}",
+      "pending": "{\"key\": \"ebkr-r2modman\", \"name\": \"r2modman\", \"owner\": \"ebkr\", \"version\": \"3.2.22\", \"created\": 1797219729.858841, \"website\": \"https://github.com/ebkr/r2modmanPlus\", \"description\": \"A simple and easy to use mod manager for many games using Thunderstore\", \"url\": \"https://thunderstore.io/c/v-rising/p/ebkr/r2modman/\", \"icon\": \"https://ccdn.thunderstore.io/live/repository/icons/ebkr-r2modman-3.2.22.png\", \"downloads\": 10994233, \"categories\": \"1.0 Update, Gloomrot Update\"}",
       "version": "3.2.22"
     },
     {
@@ -1549,14 +1549,14 @@
       "key": "itamjura-Armory",
       "last_sent": null,
       "newest": 1796639508.36302,
-      "pending": "{\"key\": \"itamjura-Armory\", \"name\": \"Armory\", \"owner\": \"itamjura\", \"version\": \"0.2.1\", \"created\": 1796639508.36302, \"website\": \"https://gitlab.com/vrisingmods/armory\", \"description\": \"Framework for custom V Rising weapons and armor with their own 3D models, icons, names, stats and recipes. Content comes as data packs (JSON + asset bundle). Install on server and every client.\", \"url\": \"https://thunderstore.io/c/v-rising/p/itamjura/Armory/\", \"icon\": \"https://ccdn.thunderstore.io/live/repository/icons/itamjura-Armory-0.2.1.png\", \"downloads\": 156, \"categories\": \"Oakveil Update, 1.0 Update, Client, Server, Mods, Gloomrot Update, Tools\"}",
+      "pending": "{\"key\": \"itamjura-Armory\", \"name\": \"Armory\", \"owner\": \"itamjura\", \"version\": \"0.2.1\", \"created\": 1796639508.36302, \"website\": \"https://gitlab.com/vrisingmods/armory\", \"description\": \"Framework for custom V Rising weapons and armor with their own 3D models, icons, names, stats and recipes. Content comes as data packs (JSON + asset bundle). Install on server and every client.\", \"url\": \"https://thunderstore.io/c/v-rising/p/itamjura/Armory/\", \"icon\": \"https://ccdn.thunderstore.io/live/repository/icons/itamjura-Armory-0.2.1.png\", \"downloads\": 155, \"categories\": \"Oakveil Update, 1.0 Update, Client, Server, Mods, Gloomrot Update, Tools\"}",
       "version": "0.2.1"
     },
     {
       "key": "itamjura-CrimsonArsenal",
       "last_sent": null,
       "newest": 1796639443.929472,
-      "pending": "{\"key\": \"itamjura-CrimsonArsenal\", \"name\": \"CrimsonArsenal\", \"owner\": \"itamjura\", \"version\": \"0.1.0\", \"created\": 1796639443.929472, \"website\": \"https://gitlab.com/vrisingmods/armory.crimsonarsenal\", \"description\": \"Eight new weapons for V Rising, one per melee type, with their own models, icons and names. Craftable at the Anvil. A content pack for the Armory framework, install on server and every client.\", \"url\": \"https://thunderstore.io/c/v-rising/p/itamjura/CrimsonArsenal/\", \"icon\": \"https://ccdn.thunderstore.io/live/repository/icons/itamjura-CrimsonArsenal-0.1.0.png\", \"downloads\": 118, \"categories\": \"Oakveil Update, 1.0 Update, Client, Server, Mods, Gloomrot Update\"}",
+      "pending": "{\"key\": \"itamjura-CrimsonArsenal\", \"name\": \"CrimsonArsenal\", \"owner\": \"itamjura\", \"version\": \"0.1.0\", \"created\": 1796639443.929472, \"website\": \"https://gitlab.com/vrisingmods/armory.crimsonarsenal\", \"description\": \"Eight new weapons for V Rising, one per melee type, with their own models, icons and names. Craftable at the Anvil. A content pack for the Armory framework, install on server and every client.\", \"url\": \"https://thunderstore.io/c/v-rising/p/itamjura/CrimsonArsenal/\", \"icon\": \"https://ccdn.thunderstore.io/live/repository/icons/itamjura-CrimsonArsenal-0.1.0.png\", \"downloads\": 117, \"categories\": \"Oakveil Update, 1.0 Update, Client, Server, Mods, Gloomrot Update\"}",
       "version": "0.1.0"
     },
     {
@@ -1829,7 +1829,7 @@
       "key": "skytech6-CrimsonDropRate",
       "last_sent": null,
       "newest": 1794088688.890723,
-      "pending": "{\"key\": \"skytech6-CrimsonDropRate\", \"name\": \"CrimsonDropRate\", \"owner\": \"skytech6\", \"version\": \"2.0.2\", \"created\": 1794088688.890723, \"website\": \"https://github.com/CrimsonMods/CrimsonDropRate/\", \"description\": \"Modifies the item group drop rate, not the item quantity drop\", \"url\": \"https://thunderstore.io/c/v-rising/p/skytech6/CrimsonDropRate/\", \"icon\": \"https://ccdn.thunderstore.io/live/repository/icons/skytech6-CrimsonDropRate-2.0.2.png\", \"downloads\": 3942, \"categories\": \"Mods, 1.0 Update, Oakveil Update, Server\"}",
+      "pending": "{\"key\": \"skytech6-CrimsonDropRate\", \"name\": \"CrimsonDropRate\", \"owner\": \"skytech6\", \"version\": \"2.0.2\", \"created\": 1794088688.890723, \"website\": \"https://github.com/CrimsonMods/CrimsonDropRate/\", \"description\": \"Modifies the item group drop rate, not the item quantity drop\", \"url\": \"https://thunderstore.io/c/v-rising/p/skytech6/CrimsonDropRate/\", \"icon\": \"https://ccdn.thunderstore.io/live/repository/icons/skytech6-CrimsonDropRate-2.0.2.png\", \"downloads\": 3941, \"categories\": \"Mods, 1.0 Update, Oakveil Update, Server\"}",
       "version": "2.0.2"
     },
     {
@@ -2039,7 +2039,7 @@
       "key": "zeeCameLsnake-V_Blood_Tracker",
       "last_sent": null,
       "newest": 1795824985.402939,
-      "pending": "{\"key\": \"zeeCameLsnake-V_Blood_Tracker\", \"name\": \"V_Blood_Tracker\", \"owner\": \"zeeCameLsnake\", \"version\": \"1.1.0\", \"created\": 1795824985.402939, \"website\": \"https://www.nexusmods.com/vrising/mods/50\", \"description\": \"Shows the live direction and distance in meters to the tracked V Blood in the HUD tracking line, and lets you choose how often the blood trail appears.\", \"url\": \"https://thunderstore.io/c/v-rising/p/zeeCameLsnake/V_Blood_Tracker/\", \"icon\": \"https://ccdn.thunderstore.io/live/repository/icons/zeeCameLsnake-V_Blood_Tracker-1.1.0.png\", \"downloads\": 699, \"categories\": \"Oakveil Update, Mods, Client\"}",
+      "pending": "{\"key\": \"zeeCameLsnake-V_Blood_Tracker\", \"name\": \"V_Blood_Tracker\", \"owner\": \"zeeCameLsnake\", \"version\": \"1.1.0\", \"created\": 1795824985.402939, \"website\": \"https://www.nexusmods.com/vrising/mods/50\", \"description\": \"Shows the live direction and distance in meters to the tracked V Blood in the HUD tracking line, and lets you choose how often the blood trail appears.\", \"url\": \"https://thunderstore.io/c/v-rising/p/zeeCameLsnake/V_Blood_Tracker/\", \"icon\": \"https://ccdn.thunderstore.io/live/repository/icons/zeeCameLsnake-V_Blood_Tracker-1.1.0.png\", \"downloads\": 696, \"categories\": \"Oakveil Update, Mods, Client\"}",
       "version": "1.1.0"
     },
     {
