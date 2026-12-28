@@ -107,7 +107,7 @@
       "key": "BloodWrath-BloodcraftStatPlanner",
       "last_sent": null,
       "newest": 1797871395.732411,
-      "pending": "{\"key\": \"BloodWrath-BloodcraftStatPlanner\", \"name\": \"BloodcraftStatPlanner\", \"owner\": \"BloodWrath\", \"version\": \"0.18.4\", \"created\": 1797871395.732411, \"website\": \"https://discord.gg/bloodwrath\", \"description\": \"Blood Wrath client UI for Bloodcraft progression, Clan Territory Outposts, Expanded Alchemy brews, Class & Prestige Talent Trees, familiar talents & battles, bounties, caravans, and Vampire Town stalls.\", \"url\": \"https://thunderstore.io/c/v-rising/p/BloodWrath/BloodcraftStatPlanner/\", \"icon\": \"https://ccdn.thunderstore.io/live/repository/icons/BloodWrath-BloodcraftStatPlanner-0.18.4.png\", \"downloads\": 194, \"categories\": \"\"}",
+      "pending": "{\"key\": \"BloodWrath-BloodcraftStatPlanner\", \"name\": \"BloodcraftStatPlanner\", \"owner\": \"BloodWrath\", \"version\": \"0.18.4\", \"created\": 1797871395.732411, \"website\": \"https://discord.gg/bloodwrath\", \"description\": \"Blood Wrath client UI for Bloodcraft progression, Clan Territory Outposts, Expanded Alchemy brews, Class & Prestige Talent Trees, familiar talents & battles, bounties, caravans, and Vampire Town stalls.\", \"url\": \"https://thunderstore.io/c/v-rising/p/BloodWrath/BloodcraftStatPlanner/\", \"icon\": \"https://ccdn.thunderstore.io/live/repository/icons/BloodWrath-BloodcraftStatPlanner-0.18.4.png\", \"downloads\": 195, \"categories\": \"\"}",
       "version": "0.18.4"
     },
     {
@@ -492,7 +492,7 @@
       "key": "KebunCrom-KebunUI",
       "last_sent": null,
       "newest": 1795051119.273088,
-      "pending": "{\"key\": \"KebunCrom-KebunUI\", \"name\": \"KebunUI\", \"owner\": \"KebunCrom\", \"version\": \"1.0.1\", \"created\": 1795051119.273088, \"website\": \"\", \"description\": \"Bloodcraft client UI. Full features on the Kebun Crom server; basic mode (Eclipse sync) on any other Bloodcraft server.\", \"url\": \"https://thunderstore.io/c/v-rising/p/KebunCrom/KebunUI/\", \"icon\": \"https://ccdn.thunderstore.io/live/repository/icons/KebunCrom-KebunUI-1.0.1.png\", \"downloads\": 617, \"categories\": \"Client\"}",
+      "pending": "{\"key\": \"KebunCrom-KebunUI\", \"name\": \"KebunUI\", \"owner\": \"KebunCrom\", \"version\": \"1.0.1\", \"created\": 1795051119.273088, \"website\": \"\", \"description\": \"Bloodcraft client UI. Full features on the Kebun Crom server; basic mode (Eclipse sync) on any other Bloodcraft server.\", \"url\": \"https://thunderstore.io/c/v-rising/p/KebunCrom/KebunUI/\", \"icon\": \"https://ccdn.thunderstore.io/live/repository/icons/KebunCrom-KebunUI-1.0.1.png\", \"downloads\": 618, \"categories\": \"Client\"}",
       "version": "1.0.1"
     },
     {
@@ -583,7 +583,7 @@
       "key": "Loto-Grimoire",
       "last_sent": null,
       "newest": 1794073297.027175,
-      "pending": "{\"key\": \"Loto-Grimoire\", \"name\": \"Grimoire\", \"owner\": \"Loto\", \"version\": \"2.42.185\", \"created\": 1794073297.027175, \"website\": \"\", \"description\": \"Client-side interface for Reliquary, Voidfall, and PerkShop on compatible V Rising servers.\", \"url\": \"https://thunderstore.io/c/v-rising/p/Loto/Grimoire/\", \"icon\": \"https://ccdn.thunderstore.io/live/repository/icons/Loto-Grimoire-2.42.185.png\", \"downloads\": 6585, \"categories\": \"Oakveil Update\"}",
+      "pending": "{\"key\": \"Loto-Grimoire\", \"name\": \"Grimoire\", \"owner\": \"Loto\", \"version\": \"2.42.185\", \"created\": 1794073297.027175, \"website\": \"\", \"description\": \"Client-side interface for Reliquary, Voidfall, and PerkShop on compatible V Rising servers.\", \"url\": \"https://thunderstore.io/c/v-rising/p/Loto/Grimoire/\", \"icon\": \"https://ccdn.thunderstore.io/live/repository/icons/Loto-Grimoire-2.42.185.png\", \"downloads\": 6586, \"categories\": \"Oakveil Update\"}",
       "version": "2.42.185"
     },
     {
@@ -1444,7 +1444,7 @@
       "key": "ebkr-r2modman",
       "last_sent": null,
       "newest": 1798449659.573902,
-      "pending": "{\"key\": \"ebkr-r2modman\", \"name\": \"r2modman\", \"owner\": \"ebkr\", \"version\": \"3.2.23\", \"created\": 1798449659.573902, \"website\": \"https://github.com/ebkr/r2modmanPlus\", \"description\": \"A simple and easy to use mod manager for many games using Thunderstore\", \"url\": \"https://thunderstore.io/c/v-rising/p/ebkr/r2modman/\", \"icon\": \"https://ccdn.thunderstore.io/live/repository/icons/ebkr-r2modman-3.2.23.png\", \"downloads\": 11036887, \"categories\": \"1.0 Update, Gloomrot Update\"}",
+      "pending": "{\"key\": \"ebkr-r2modman\", \"name\": \"r2modman\", \"owner\": \"ebkr\", \"version\": \"3.2.23\", \"created\": 1798449659.573902, \"website\": \"https://github.com/ebkr/r2modmanPlus\", \"description\": \"A simple and easy to use mod manager for many games using Thunderstore\", \"url\": \"https://thunderstore.io/c/v-rising/p/ebkr/r2modman/\", \"icon\": \"https://ccdn.thunderstore.io/live/repository/icons/ebkr-r2modman-3.2.23.png\", \"downloads\": 11037181, \"categories\": \"1.0 Update, Gloomrot Update\"}",
       "version": "3.2.23"
     },
     {
@@ -1794,7 +1794,7 @@
       "key": "skytech6-AutoBrazier",
       "last_sent": null,
       "newest": 1794089495.752656,
-      "pending": "{\"key\": \"skytech6-AutoBrazier\", \"name\": \"AutoBrazier\", \"owner\": \"skytech6\", \"version\": \"2.0.2\", \"created\": 1794089495.752656, \"website\": \"https://discord.gg/xzd5U5cNyD\", \"description\": \"Customize the functionality of the brazier\", \"url\": \"https://thunderstore.io/c/v-rising/p/skytech6/AutoBrazier/\", \"icon\": \"https://ccdn.thunderstore.io/live/repository/icons/skytech6-AutoBrazier-2.0.2.png\", \"downloads\": 16705, \"categories\": \"Oakveil Update, 1.0 Update, Server, Mods\"}",
+      "pending": "{\"key\": \"skytech6-AutoBrazier\", \"name\": \"AutoBrazier\", \"owner\": \"skytech6\", \"version\": \"2.0.2\", \"created\": 1794089495.752656, \"website\": \"https://discord.gg/xzd5U5cNyD\", \"description\": \"Customize the functionality of the brazier\", \"url\": \"https://thunderstore.io/c/v-rising/p/skytech6/AutoBrazier/\", \"icon\": \"https://ccdn.thunderstore.io/live/repository/icons/skytech6-AutoBrazier-2.0.2.png\", \"downloads\": 16706, \"categories\": \"Oakveil Update, 1.0 Update, Server, Mods\"}",
       "version": "2.0.2"
     },
     {
@@ -1815,7 +1815,7 @@
       "key": "skytech6-CrimsonChatFilter",
       "last_sent": null,
       "newest": 1794090219.175027,
-      "pending": "{\"key\": \"skytech6-CrimsonChatFilter\", \"name\": \"CrimsonChatFilter\", \"owner\": \"skytech6\", \"version\": \"2.1.1\", \"created\": 1794090219.175027, \"website\": \"https://discord.gg/xzd5U5cNyD\", \"description\": \"Automated Moderation for Server Chat\", \"url\": \"https://thunderstore.io/c/v-rising/p/skytech6/CrimsonChatFilter/\", \"icon\": \"https://ccdn.thunderstore.io/live/repository/icons/skytech6-CrimsonChatFilter-2.1.1.png\", \"downloads\": 2510, \"categories\": \"Oakveil Update, 1.0 Update, Server, Mods\"}",
+      "pending": "{\"key\": \"skytech6-CrimsonChatFilter\", \"name\": \"CrimsonChatFilter\", \"owner\": \"skytech6\", \"version\": \"2.1.1\", \"created\": 1794090219.175027, \"website\": \"https://discord.gg/xzd5U5cNyD\", \"description\": \"Automated Moderation for Server Chat\", \"url\": \"https://thunderstore.io/c/v-rising/p/skytech6/CrimsonChatFilter/\", \"icon\": \"https://ccdn.thunderstore.io/live/repository/icons/skytech6-CrimsonChatFilter-2.1.1.png\", \"downloads\": 2511, \"categories\": \"Oakveil Update, 1.0 Update, Server, Mods\"}",
       "version": "2.1.1"
     },
     {
@@ -1836,7 +1836,7 @@
       "key": "skytech6-CrimsonDropRate",
       "last_sent": null,
       "newest": 1794088688.890723,
-      "pending": "{\"key\": \"skytech6-CrimsonDropRate\", \"name\": \"CrimsonDropRate\", \"owner\": \"skytech6\", \"version\": \"2.0.2\", \"created\": 1794088688.890723, \"website\": \"https://github.com/CrimsonMods/CrimsonDropRate/\", \"description\": \"Modifies the item group drop rate, not the item quantity drop\", \"url\": \"https://thunderstore.io/c/v-rising/p/skytech6/CrimsonDropRate/\", \"icon\": \"https://ccdn.thunderstore.io/live/repository/icons/skytech6-CrimsonDropRate-2.0.2.png\", \"downloads\": 3971, \"categories\": \"Oakveil Update, 1.0 Update, Server, Mods\"}",
+      "pending": "{\"key\": \"skytech6-CrimsonDropRate\", \"name\": \"CrimsonDropRate\", \"owner\": \"skytech6\", \"version\": \"2.0.2\", \"created\": 1794088688.890723, \"website\": \"https://github.com/CrimsonMods/CrimsonDropRate/\", \"description\": \"Modifies the item group drop rate, not the item quantity drop\", \"url\": \"https://thunderstore.io/c/v-rising/p/skytech6/CrimsonDropRate/\", \"icon\": \"https://ccdn.thunderstore.io/live/repository/icons/skytech6-CrimsonDropRate-2.0.2.png\", \"downloads\": 3972, \"categories\": \"Oakveil Update, 1.0 Update, Server, Mods\"}",
       "version": "2.0.2"
     },
     {
@@ -1871,7 +1871,7 @@
       "key": "skytech6-CrimsonHunt",
       "last_sent": null,
       "newest": 1794093416.905215,
-      "pending": "{\"key\": \"skytech6-CrimsonHunt\", \"name\": \"CrimsonHunt\", \"owner\": \"skytech6\", \"version\": \"1.0.3\", \"created\": 1794093416.905215, \"website\": \"https://discord.gg/xzd5U5cNyD\", \"description\": \"Create battle-pass like rewards for V Blood hunting\", \"url\": \"https://thunderstore.io/c/v-rising/p/skytech6/CrimsonHunt/\", \"icon\": \"https://ccdn.thunderstore.io/live/repository/icons/skytech6-CrimsonHunt-1.0.3.png\", \"downloads\": 4304, \"categories\": \"Oakveil Update, 1.0 Update, Server, Mods\"}",
+      "pending": "{\"key\": \"skytech6-CrimsonHunt\", \"name\": \"CrimsonHunt\", \"owner\": \"skytech6\", \"version\": \"1.0.3\", \"created\": 1794093416.905215, \"website\": \"https://discord.gg/xzd5U5cNyD\", \"description\": \"Create battle-pass like rewards for V Blood hunting\", \"url\": \"https://thunderstore.io/c/v-rising/p/skytech6/CrimsonHunt/\", \"icon\": \"https://ccdn.thunderstore.io/live/repository/icons/skytech6-CrimsonHunt-1.0.3.png\", \"downloads\": 4305, \"categories\": \"Oakveil Update, 1.0 Update, Server, Mods\"}",
       "version": "1.0.3"
     },
     {
@@ -1955,7 +1955,7 @@
       "key": "skytech6-Intro_Skip",
       "last_sent": null,
       "newest": 1794088991.385013,
-      "pending": "{\"key\": \"skytech6-Intro_Skip\", \"name\": \"Intro_Skip\", \"owner\": \"skytech6\", \"version\": \"2.0.1\", \"created\": 1794088991.385013, \"website\": \"https://discord.gg/xzd5U5cNyD\", \"description\": \"Skip the intro video straight to main menu\", \"url\": \"https://thunderstore.io/c/v-rising/p/skytech6/Intro_Skip/\", \"icon\": \"https://ccdn.thunderstore.io/live/repository/icons/skytech6-Intro_Skip-2.0.1.png\", \"downloads\": 3344, \"categories\": \"Mods, Oakveil Update, Server, Client\"}",
+      "pending": "{\"key\": \"skytech6-Intro_Skip\", \"name\": \"Intro_Skip\", \"owner\": \"skytech6\", \"version\": \"2.0.1\", \"created\": 1794088991.385013, \"website\": \"https://discord.gg/xzd5U5cNyD\", \"description\": \"Skip the intro video straight to main menu\", \"url\": \"https://thunderstore.io/c/v-rising/p/skytech6/Intro_Skip/\", \"icon\": \"https://ccdn.thunderstore.io/live/repository/icons/skytech6-Intro_Skip-2.0.1.png\", \"downloads\": 3345, \"categories\": \"Mods, Oakveil Update, Server, Client\"}",
       "version": "2.0.1"
     },
     {
@@ -1976,14 +1976,14 @@
       "key": "skytech6-Remove_Vignette",
       "last_sent": null,
       "newest": 1794089234.333318,
-      "pending": "{\"key\": \"skytech6-Remove_Vignette\", \"name\": \"Remove_Vignette\", \"owner\": \"skytech6\", \"version\": \"2.0.1\", \"created\": 1794089234.333318, \"website\": \"https://discord.gg/xzd5U5cNyD\", \"description\": \"Removes the vignette from the screen\", \"url\": \"https://thunderstore.io/c/v-rising/p/skytech6/Remove_Vignette/\", \"icon\": \"https://ccdn.thunderstore.io/live/repository/icons/skytech6-Remove_Vignette-2.0.1.png\", \"downloads\": 1424, \"categories\": \"Mods, Oakveil Update, Client\"}",
+      "pending": "{\"key\": \"skytech6-Remove_Vignette\", \"name\": \"Remove_Vignette\", \"owner\": \"skytech6\", \"version\": \"2.0.1\", \"created\": 1794089234.333318, \"website\": \"https://discord.gg/xzd5U5cNyD\", \"description\": \"Removes the vignette from the screen\", \"url\": \"https://thunderstore.io/c/v-rising/p/skytech6/Remove_Vignette/\", \"icon\": \"https://ccdn.thunderstore.io/live/repository/icons/skytech6-Remove_Vignette-2.0.1.png\", \"downloads\": 1425, \"categories\": \"Mods, Oakveil Update, Client\"}",
       "version": "2.0.1"
     },
     {
       "key": "skytech6-VAMP",
       "last_sent": null,
       "newest": 1794083118.843231,
-      "pending": "{\"key\": \"skytech6-VAMP\", \"name\": \"VAMP\", \"owner\": \"skytech6\", \"version\": \"2.0.0\", \"created\": 1794083118.843231, \"website\": \"https://vrising.wiki/\", \"description\": \"V Rising API Modding Platform\", \"url\": \"https://thunderstore.io/c/v-rising/p/skytech6/VAMP/\", \"icon\": \"https://ccdn.thunderstore.io/live/repository/icons/skytech6-VAMP-2.0.0.png\", \"downloads\": 18779, \"categories\": \"Oakveil Update, Server, Mods\"}",
+      "pending": "{\"key\": \"skytech6-VAMP\", \"name\": \"VAMP\", \"owner\": \"skytech6\", \"version\": \"2.0.0\", \"created\": 1794083118.843231, \"website\": \"https://vrising.wiki/\", \"description\": \"V Rising API Modding Platform\", \"url\": \"https://thunderstore.io/c/v-rising/p/skytech6/VAMP/\", \"icon\": \"https://ccdn.thunderstore.io/live/repository/icons/skytech6-VAMP-2.0.0.png\", \"downloads\": 18781, \"categories\": \"Oakveil Update, Server, Mods\"}",
       "version": "2.0.0"
     },
     {
@@ -2046,7 +2046,7 @@
       "key": "zeeCameLsnake-V_Blood_Tracker",
       "last_sent": null,
       "newest": 1795824985.402939,
-      "pending": "{\"key\": \"zeeCameLsnake-V_Blood_Tracker\", \"name\": \"V_Blood_Tracker\", \"owner\": \"zeeCameLsnake\", \"version\": \"1.1.0\", \"created\": 1795824985.402939, \"website\": \"https://www.nexusmods.com/vrising/mods/50\", \"description\": \"Shows the live direction and distance in meters to the tracked V Blood in the HUD tracking line, and lets you choose how often the blood trail appears.\", \"url\": \"https://thunderstore.io/c/v-rising/p/zeeCameLsnake/V_Blood_Tracker/\", \"icon\": \"https://ccdn.thunderstore.io/live/repository/icons/zeeCameLsnake-V_Blood_Tracker-1.1.0.png\", \"downloads\": 767, \"categories\": \"Mods, Oakveil Update, Client\"}",
+      "pending": "{\"key\": \"zeeCameLsnake-V_Blood_Tracker\", \"name\": \"V_Blood_Tracker\", \"owner\": \"zeeCameLsnake\", \"version\": \"1.1.0\", \"created\": 1795824985.402939, \"website\": \"https://www.nexusmods.com/vrising/mods/50\", \"description\": \"Shows the live direction and distance in meters to the tracked V Blood in the HUD tracking line, and lets you choose how often the blood trail appears.\", \"url\": \"https://thunderstore.io/c/v-rising/p/zeeCameLsnake/V_Blood_Tracker/\", \"icon\": \"https://ccdn.thunderstore.io/live/repository/icons/zeeCameLsnake-V_Blood_Tracker-1.1.0.png\", \"downloads\": 768, \"categories\": \"Mods, Oakveil Update, Client\"}",
       "version": "1.1.0"
     },
     {
@@ -2060,7 +2060,7 @@
       "key": "zeeCameLsnake-VeinControl",
       "last_sent": null,
       "newest": 1795166472.959997,
-      "pending": "{\"key\": \"zeeCameLsnake-VeinControl\", \"name\": \"VeinControl\", \"owner\": \"zeeCameLsnake\", \"version\": \"1.0.0\", \"created\": 1795166472.959997, \"website\": \"https://www.nexusmods.com/vrising/mods/61\", \"description\": \"The bite you can take back: stop a feed early with your interrupt key, and your high-blood target survives. Biting gets its own key, so Interact grabs the loot next to wounded enemies instead of their throat.\", \"url\": \"https://thunderstore.io/c/v-rising/p/zeeCameLsnake/VeinControl/\", \"icon\": \"https://ccdn.thunderstore.io/live/repository/icons/zeeCameLsnake-VeinControl-1.0.0.png\", \"downloads\": 131, \"categories\": \"Mods, Oakveil Update, Server, Client\"}",
+      "pending": "{\"key\": \"zeeCameLsnake-VeinControl\", \"name\": \"VeinControl\", \"owner\": \"zeeCameLsnake\", \"version\": \"1.0.0\", \"created\": 1795166472.959997, \"website\": \"https://www.nexusmods.com/vrising/mods/61\", \"description\": \"The bite you can take back: stop a feed early with your interrupt key, and your high-blood target survives. Biting gets its own key, so Interact grabs the loot next to wounded enemies instead of their throat.\", \"url\": \"https://thunderstore.io/c/v-rising/p/zeeCameLsnake/VeinControl/\", \"icon\": \"https://ccdn.thunderstore.io/live/repository/icons/zeeCameLsnake-VeinControl-1.0.0.png\", \"downloads\": 132, \"categories\": \"Mods, Oakveil Update, Server, Client\"}",
       "version": "1.0.0"
     },
     {
