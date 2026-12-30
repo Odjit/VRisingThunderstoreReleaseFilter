@@ -462,7 +462,7 @@
     },
     {
       "key": "HeiDev-Slingshot",
-      "last_sent": null,
+      "last_sent": 1798599021.9695811,
       "newest": 1798595734.520891,
       "pending": "{\"key\": \"HeiDev-Slingshot\", \"name\": \"Slingshot\", \"owner\": \"HeiDev\", \"version\": \"0.1.0\", \"created\": 1798595734.520891, \"website\": \"https://github.com/Heidiode/Slingshot\", \"description\": \"Turns the Bone Crossbow into a slingshot that throws sticky bombs, earns experience and evolves through 10 tiers. Server-side only.\", \"url\": \"https://thunderstore.io/c/v-rising/p/HeiDev/Slingshot/\", \"icon\": \"https://ccdn.thunderstore.io/live/repository/icons/HeiDev-Slingshot-0.1.0.png\", \"downloads\": 1, \"categories\": \"Server, Mods\"}",
       "version": "0.1.0"
