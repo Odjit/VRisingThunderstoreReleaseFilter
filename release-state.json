@@ -464,7 +464,7 @@
       "key": "HeiDev-Broodline",
       "last_sent": 1798681523.3394272,
       "newest": 1798680297.401778,
-      "pending": "{\"key\": \"HeiDev-Broodline\", \"name\": \"Broodline\", \"owner\": \"HeiDev\", \"version\": \"0.1.0\", \"created\": 1798680297.401778, \"website\": \"https://github.com/Heidiode/Broodline\", \"description\": \"Raise a wolf or a spider that fights by your side, gains levels and evolves through 5 stages, up to a V Blood form. Server-side only.\", \"url\": \"https://thunderstore.io/c/v-rising/p/HeiDev/Broodline/\", \"icon\": \"https://ccdn.thunderstore.io/live/repository/icons/HeiDev-Broodline-0.1.0.png\", \"downloads\": 0, \"categories\": \"Server, Mods\"}",
+      "pending": null,
       "version": "0.1.0"
     },
     {
