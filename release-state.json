@@ -1458,7 +1458,7 @@
       "key": "ebkr-r2modman",
       "last_sent": null,
       "newest": 1798449659.573902,
-      "pending": "{\"key\": \"ebkr-r2modman\", \"name\": \"r2modman\", \"owner\": \"ebkr\", \"version\": \"3.2.23\", \"created\": 1798449659.573902, \"website\": \"https://github.com/ebkr/r2modmanPlus\", \"description\": \"A simple and easy to use mod manager for many games using Thunderstore\", \"url\": \"https://thunderstore.io/c/v-rising/p/ebkr/r2modman/\", \"icon\": \"https://ccdn.thunderstore.io/live/repository/icons/ebkr-r2modman-3.2.23.png\", \"downloads\": 11056883, \"categories\": \"1.0 Update, Gloomrot Update\"}",
+      "pending": "{\"key\": \"ebkr-r2modman\", \"name\": \"r2modman\", \"owner\": \"ebkr\", \"version\": \"3.2.23\", \"created\": 1798449659.573902, \"website\": \"https://github.com/ebkr/r2modmanPlus\", \"description\": \"A simple and easy to use mod manager for many games using Thunderstore\", \"url\": \"https://thunderstore.io/c/v-rising/p/ebkr/r2modman/\", \"icon\": \"https://ccdn.thunderstore.io/live/repository/icons/ebkr-r2modman-3.2.23.png\", \"downloads\": 11056629, \"categories\": \"1.0 Update, Gloomrot Update\"}",
       "version": "3.2.23"
     },
     {
@@ -1493,7 +1493,7 @@
       "key": "harry2258-ExploredResources",
       "last_sent": null,
       "newest": 1798512459.298817,
-      "pending": "{\"key\": \"harry2258-ExploredResources\", \"name\": \"ExploredResources\", \"owner\": \"harry2258\", \"version\": \"1.0.4\", \"created\": 1798512459.298817, \"website\": \"\", \"description\": \"Explored Resources marks ores, crystals, herbs and rare materials in explored areas. Filter by item, spot randomized spawns and show the same resources on your minimap.\", \"url\": \"https://thunderstore.io/c/v-rising/p/harry2258/ExploredResources/\", \"icon\": \"https://ccdn.thunderstore.io/live/repository/icons/harry2258-ExploredResources-1.0.4.png\", \"downloads\": 58, \"categories\": \"Mods, Server, Client\"}",
+      "pending": "{\"key\": \"harry2258-ExploredResources\", \"name\": \"ExploredResources\", \"owner\": \"harry2258\", \"version\": \"1.0.4\", \"created\": 1798512459.298817, \"website\": \"\", \"description\": \"Explored Resources marks ores, crystals, herbs and rare materials in explored areas. Filter by item, spot randomized spawns and show the same resources on your minimap.\", \"url\": \"https://thunderstore.io/c/v-rising/p/harry2258/ExploredResources/\", \"icon\": \"https://ccdn.thunderstore.io/live/repository/icons/harry2258-ExploredResources-1.0.4.png\", \"downloads\": 57, \"categories\": \"Mods, Server, Client\"}",
       "version": "1.0.4"
     },
     {
@@ -1857,7 +1857,7 @@
       "key": "skytech6-CrimsonDropRate",
       "last_sent": null,
       "newest": 1794088688.890723,
-      "pending": "{\"key\": \"skytech6-CrimsonDropRate\", \"name\": \"CrimsonDropRate\", \"owner\": \"skytech6\", \"version\": \"2.0.2\", \"created\": 1794088688.890723, \"website\": \"https://github.com/CrimsonMods/CrimsonDropRate/\", \"description\": \"Modifies the item group drop rate, not the item quantity drop\", \"url\": \"https://thunderstore.io/c/v-rising/p/skytech6/CrimsonDropRate/\", \"icon\": \"https://ccdn.thunderstore.io/live/repository/icons/skytech6-CrimsonDropRate-2.0.2.png\", \"downloads\": 3983, \"categories\": \"Oakveil Update, 1.0 Update, Server, Mods\"}",
+      "pending": "{\"key\": \"skytech6-CrimsonDropRate\", \"name\": \"CrimsonDropRate\", \"owner\": \"skytech6\", \"version\": \"2.0.2\", \"created\": 1794088688.890723, \"website\": \"https://github.com/CrimsonMods/CrimsonDropRate/\", \"description\": \"Modifies the item group drop rate, not the item quantity drop\", \"url\": \"https://thunderstore.io/c/v-rising/p/skytech6/CrimsonDropRate/\", \"icon\": \"https://ccdn.thunderstore.io/live/repository/icons/skytech6-CrimsonDropRate-2.0.2.png\", \"downloads\": 3982, \"categories\": \"Oakveil Update, 1.0 Update, Server, Mods\"}",
       "version": "2.0.2"
     },
     {
@@ -2046,7 +2046,7 @@
       "key": "zeeCameLsnake-Horse_Appraiser",
       "last_sent": null,
       "newest": 1793661918.33326,
-      "pending": "{\"key\": \"zeeCameLsnake-Horse_Appraiser\", \"name\": \"Horse_Appraiser\", \"owner\": \"zeeCameLsnake\", \"version\": \"1.0.0\", \"created\": 1793661918.33326, \"website\": \"https://www.nexusmods.com/vrising/mods/52\", \"description\": \"Which horse should you steal? Decide in seconds: percent of max per stat, color-coded weak/average/strong rolls and a weighted 0-10 rating, right in the horse window.\", \"url\": \"https://thunderstore.io/c/v-rising/p/zeeCameLsnake/Horse_Appraiser/\", \"icon\": \"https://ccdn.thunderstore.io/live/repository/icons/zeeCameLsnake-Horse_Appraiser-1.0.0.png\", \"downloads\": 388, \"categories\": \"Mods, 1.0 Update, Oakveil Update, Client\"}",
+      "pending": "{\"key\": \"zeeCameLsnake-Horse_Appraiser\", \"name\": \"Horse_Appraiser\", \"owner\": \"zeeCameLsnake\", \"version\": \"1.0.0\", \"created\": 1793661918.33326, \"website\": \"https://www.nexusmods.com/vrising/mods/52\", \"description\": \"Which horse should you steal? Decide in seconds: percent of max per stat, color-coded weak/average/strong rolls and a weighted 0-10 rating, right in the horse window.\", \"url\": \"https://thunderstore.io/c/v-rising/p/zeeCameLsnake/Horse_Appraiser/\", \"icon\": \"https://ccdn.thunderstore.io/live/repository/icons/zeeCameLsnake-Horse_Appraiser-1.0.0.png\", \"downloads\": 387, \"categories\": \"Mods, 1.0 Update, Oakveil Update, Client\"}",
       "version": "1.0.0"
     },
     {
@@ -2067,7 +2067,7 @@
       "key": "zeeCameLsnake-V_Blood_Tracker",
       "last_sent": null,
       "newest": 1795824985.402939,
-      "pending": "{\"key\": \"zeeCameLsnake-V_Blood_Tracker\", \"name\": \"V_Blood_Tracker\", \"owner\": \"zeeCameLsnake\", \"version\": \"1.1.0\", \"created\": 1795824985.402939, \"website\": \"https://www.nexusmods.com/vrising/mods/50\", \"description\": \"Shows the live direction and distance in meters to the tracked V Blood in the HUD tracking line, and lets you choose how often the blood trail appears.\", \"url\": \"https://thunderstore.io/c/v-rising/p/zeeCameLsnake/V_Blood_Tracker/\", \"icon\": \"https://ccdn.thunderstore.io/live/repository/icons/zeeCameLsnake-V_Blood_Tracker-1.1.0.png\", \"downloads\": 813, \"categories\": \"Mods, Oakveil Update, Client\"}",
+      "pending": "{\"key\": \"zeeCameLsnake-V_Blood_Tracker\", \"name\": \"V_Blood_Tracker\", \"owner\": \"zeeCameLsnake\", \"version\": \"1.1.0\", \"created\": 1795824985.402939, \"website\": \"https://www.nexusmods.com/vrising/mods/50\", \"description\": \"Shows the live direction and distance in meters to the tracked V Blood in the HUD tracking line, and lets you choose how often the blood trail appears.\", \"url\": \"https://thunderstore.io/c/v-rising/p/zeeCameLsnake/V_Blood_Tracker/\", \"icon\": \"https://ccdn.thunderstore.io/live/repository/icons/zeeCameLsnake-V_Blood_Tracker-1.1.0.png\", \"downloads\": 812, \"categories\": \"Mods, Oakveil Update, Client\"}",
       "version": "1.1.0"
     },
     {
