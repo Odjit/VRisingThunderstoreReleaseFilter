@@ -331,7 +331,7 @@
       "key": "FAiNEL-ShopUI_Client",
       "last_sent": null,
       "newest": 1795029707.296782,
-      "pending": "{\"key\": \"FAiNEL-ShopUI_Client\", \"name\": \"ShopUI_Client\", \"owner\": \"FAiNEL\", \"version\": \"0.1.12\", \"created\": 1795029707.296782, \"website\": \"https://wargm.ru/server/81982\", \"description\": \"CLIENT-ONLY build of ShopUI for V Rising: merchant (NPC trader) panel, trader names above NPCs, 7 colour schemes. Requires the ShopUI server module on the server - the client alone does nothing. Made for the BLOODLUST server.\", \"url\": \"https://thunderstore.io/c/v-rising/p/FAiNEL/ShopUI_Client/\", \"icon\": \"https://ccdn.thunderstore.io/live/repository/icons/FAiNEL-ShopUI_Client-0.1.12.png\", \"downloads\": 662, \"categories\": \"Mods, Client\"}",
+      "pending": "{\"key\": \"FAiNEL-ShopUI_Client\", \"name\": \"ShopUI_Client\", \"owner\": \"FAiNEL\", \"version\": \"0.1.12\", \"created\": 1795029707.296782, \"website\": \"https://wargm.ru/server/81982\", \"description\": \"CLIENT-ONLY build of ShopUI for V Rising: merchant (NPC trader) panel, trader names above NPCs, 7 colour schemes. Requires the ShopUI server module on the server - the client alone does nothing. Made for the BLOODLUST server.\", \"url\": \"https://thunderstore.io/c/v-rising/p/FAiNEL/ShopUI_Client/\", \"icon\": \"https://ccdn.thunderstore.io/live/repository/icons/FAiNEL-ShopUI_Client-0.1.12.png\", \"downloads\": 666, \"categories\": \"Mods, Client\"}",
       "version": "0.1.12"
     },
     {
@@ -1465,7 +1465,7 @@
       "key": "ebkr-r2modman",
       "last_sent": null,
       "newest": 1798449659.573902,
-      "pending": "{\"key\": \"ebkr-r2modman\", \"name\": \"r2modman\", \"owner\": \"ebkr\", \"version\": \"3.2.23\", \"created\": 1798449659.573902, \"website\": \"https://github.com/ebkr/r2modmanPlus\", \"description\": \"A simple and easy to use mod manager for many games using Thunderstore\", \"url\": \"https://thunderstore.io/c/v-rising/p/ebkr/r2modman/\", \"icon\": \"https://ccdn.thunderstore.io/live/repository/icons/ebkr-r2modman-3.2.23.png\", \"downloads\": 11064687, \"categories\": \"1.0 Update, Gloomrot Update\"}",
+      "pending": "{\"key\": \"ebkr-r2modman\", \"name\": \"r2modman\", \"owner\": \"ebkr\", \"version\": \"3.2.23\", \"created\": 1798449659.573902, \"website\": \"https://github.com/ebkr/r2modmanPlus\", \"description\": \"A simple and easy to use mod manager for many games using Thunderstore\", \"url\": \"https://thunderstore.io/c/v-rising/p/ebkr/r2modman/\", \"icon\": \"https://ccdn.thunderstore.io/live/repository/icons/ebkr-r2modman-3.2.23.png\", \"downloads\": 11064911, \"categories\": \"1.0 Update, Gloomrot Update\"}",
       "version": "3.2.23"
     },
     {
@@ -1500,7 +1500,7 @@
       "key": "harry2258-ExploredResources",
       "last_sent": null,
       "newest": 1798512459.298817,
-      "pending": "{\"key\": \"harry2258-ExploredResources\", \"name\": \"ExploredResources\", \"owner\": \"harry2258\", \"version\": \"1.0.4\", \"created\": 1798512459.298817, \"website\": \"\", \"description\": \"Explored Resources marks ores, crystals, herbs and rare materials in explored areas. Filter by item, spot randomized spawns and show the same resources on your minimap.\", \"url\": \"https://thunderstore.io/c/v-rising/p/harry2258/ExploredResources/\", \"icon\": \"https://ccdn.thunderstore.io/live/repository/icons/harry2258-ExploredResources-1.0.4.png\", \"downloads\": 67, \"categories\": \"Mods, Server, Client\"}",
+      "pending": "{\"key\": \"harry2258-ExploredResources\", \"name\": \"ExploredResources\", \"owner\": \"harry2258\", \"version\": \"1.0.4\", \"created\": 1798512459.298817, \"website\": \"\", \"description\": \"Explored Resources marks ores, crystals, herbs and rare materials in explored areas. Filter by item, spot randomized spawns and show the same resources on your minimap.\", \"url\": \"https://thunderstore.io/c/v-rising/p/harry2258/ExploredResources/\", \"icon\": \"https://ccdn.thunderstore.io/live/repository/icons/harry2258-ExploredResources-1.0.4.png\", \"downloads\": 69, \"categories\": \"Mods, Server, Client\"}",
       "version": "1.0.4"
     },
     {
@@ -1584,14 +1584,14 @@
       "key": "itamjura-Armory",
       "last_sent": null,
       "newest": 1796639508.36302,
-      "pending": "{\"key\": \"itamjura-Armory\", \"name\": \"Armory\", \"owner\": \"itamjura\", \"version\": \"0.2.1\", \"created\": 1796639508.36302, \"website\": \"https://gitlab.com/vrisingmods/armory\", \"description\": \"Framework for custom V Rising weapons and armor with their own 3D models, icons, names, stats and recipes. Content comes as data packs (JSON + asset bundle). Install on server and every client.\", \"url\": \"https://thunderstore.io/c/v-rising/p/itamjura/Armory/\", \"icon\": \"https://ccdn.thunderstore.io/live/repository/icons/itamjura-Armory-0.2.1.png\", \"downloads\": 304, \"categories\": \"Oakveil Update, Tools, 1.0 Update, Server, Mods, Client, Gloomrot Update\"}",
+      "pending": "{\"key\": \"itamjura-Armory\", \"name\": \"Armory\", \"owner\": \"itamjura\", \"version\": \"0.2.1\", \"created\": 1796639508.36302, \"website\": \"https://gitlab.com/vrisingmods/armory\", \"description\": \"Framework for custom V Rising weapons and armor with their own 3D models, icons, names, stats and recipes. Content comes as data packs (JSON + asset bundle). Install on server and every client.\", \"url\": \"https://thunderstore.io/c/v-rising/p/itamjura/Armory/\", \"icon\": \"https://ccdn.thunderstore.io/live/repository/icons/itamjura-Armory-0.2.1.png\", \"downloads\": 305, \"categories\": \"Oakveil Update, Tools, 1.0 Update, Server, Mods, Client, Gloomrot Update\"}",
       "version": "0.2.1"
     },
     {
       "key": "itamjura-CrimsonArsenal",
       "last_sent": null,
       "newest": 1796639443.929472,
-      "pending": "{\"key\": \"itamjura-CrimsonArsenal\", \"name\": \"CrimsonArsenal\", \"owner\": \"itamjura\", \"version\": \"0.1.0\", \"created\": 1796639443.929472, \"website\": \"https://gitlab.com/vrisingmods/armory.crimsonarsenal\", \"description\": \"Eight new weapons for V Rising, one per melee type, with their own models, icons and names. Craftable at the Anvil. A content pack for the Armory framework, install on server and every client.\", \"url\": \"https://thunderstore.io/c/v-rising/p/itamjura/CrimsonArsenal/\", \"icon\": \"https://ccdn.thunderstore.io/live/repository/icons/itamjura-CrimsonArsenal-0.1.0.png\", \"downloads\": 249, \"categories\": \"Oakveil Update, 1.0 Update, Server, Mods, Client, Gloomrot Update\"}",
+      "pending": "{\"key\": \"itamjura-CrimsonArsenal\", \"name\": \"CrimsonArsenal\", \"owner\": \"itamjura\", \"version\": \"0.1.0\", \"created\": 1796639443.929472, \"website\": \"https://gitlab.com/vrisingmods/armory.crimsonarsenal\", \"description\": \"Eight new weapons for V Rising, one per melee type, with their own models, icons and names. Craftable at the Anvil. A content pack for the Armory framework, install on server and every client.\", \"url\": \"https://thunderstore.io/c/v-rising/p/itamjura/CrimsonArsenal/\", \"icon\": \"https://ccdn.thunderstore.io/live/repository/icons/itamjura-CrimsonArsenal-0.1.0.png\", \"downloads\": 250, \"categories\": \"Oakveil Update, 1.0 Update, Server, Mods, Client, Gloomrot Update\"}",
       "version": "0.1.0"
     },
     {
@@ -1864,7 +1864,7 @@
       "key": "skytech6-CrimsonDropRate",
       "last_sent": null,
       "newest": 1794088688.890723,
-      "pending": "{\"key\": \"skytech6-CrimsonDropRate\", \"name\": \"CrimsonDropRate\", \"owner\": \"skytech6\", \"version\": \"2.0.2\", \"created\": 1794088688.890723, \"website\": \"https://github.com/CrimsonMods/CrimsonDropRate/\", \"description\": \"Modifies the item group drop rate, not the item quantity drop\", \"url\": \"https://thunderstore.io/c/v-rising/p/skytech6/CrimsonDropRate/\", \"icon\": \"https://ccdn.thunderstore.io/live/repository/icons/skytech6-CrimsonDropRate-2.0.2.png\", \"downloads\": 3984, \"categories\": \"Oakveil Update, 1.0 Update, Server, Mods\"}",
+      "pending": "{\"key\": \"skytech6-CrimsonDropRate\", \"name\": \"CrimsonDropRate\", \"owner\": \"skytech6\", \"version\": \"2.0.2\", \"created\": 1794088688.890723, \"website\": \"https://github.com/CrimsonMods/CrimsonDropRate/\", \"description\": \"Modifies the item group drop rate, not the item quantity drop\", \"url\": \"https://thunderstore.io/c/v-rising/p/skytech6/CrimsonDropRate/\", \"icon\": \"https://ccdn.thunderstore.io/live/repository/icons/skytech6-CrimsonDropRate-2.0.2.png\", \"downloads\": 3985, \"categories\": \"Oakveil Update, 1.0 Update, Server, Mods\"}",
       "version": "2.0.2"
     },
     {
@@ -1878,7 +1878,7 @@
       "key": "skytech6-CrimsonFAQ",
       "last_sent": null,
       "newest": 1794090605.7197,
-      "pending": "{\"key\": \"skytech6-CrimsonFAQ\", \"name\": \"CrimsonFAQ\", \"owner\": \"skytech6\", \"version\": \"2.1.1\", \"created\": 1794090605.7197, \"website\": \"https://github.com/CrimsonMods/CrimsonFAQ/\", \"description\": \"AutoResponse System\", \"url\": \"https://thunderstore.io/c/v-rising/p/skytech6/CrimsonFAQ/\", \"icon\": \"https://ccdn.thunderstore.io/live/repository/icons/skytech6-CrimsonFAQ-2.1.1.png\", \"downloads\": 1841, \"categories\": \"Oakveil Update, 1.0 Update, Server, Mods\"}",
+      "pending": "{\"key\": \"skytech6-CrimsonFAQ\", \"name\": \"CrimsonFAQ\", \"owner\": \"skytech6\", \"version\": \"2.1.1\", \"created\": 1794090605.7197, \"website\": \"https://github.com/CrimsonMods/CrimsonFAQ/\", \"description\": \"AutoResponse System\", \"url\": \"https://thunderstore.io/c/v-rising/p/skytech6/CrimsonFAQ/\", \"icon\": \"https://ccdn.thunderstore.io/live/repository/icons/skytech6-CrimsonFAQ-2.1.1.png\", \"downloads\": 1842, \"categories\": \"Oakveil Update, 1.0 Update, Server, Mods\"}",
       "version": "2.1.1"
     },
     {
@@ -1934,7 +1934,7 @@
       "key": "skytech6-CrimsonMoon",
       "last_sent": null,
       "newest": 1794091874.911258,
-      "pending": "{\"key\": \"skytech6-CrimsonMoon\", \"name\": \"CrimsonMoon\", \"owner\": \"skytech6\", \"version\": \"1.0.4\", \"created\": 1794091874.911258, \"website\": \"https://discord.gg/xzd5U5cNyD\", \"description\": \"A sacrificial alter to praise the moon! Honor it in return for a blood moon!\", \"url\": \"https://thunderstore.io/c/v-rising/p/skytech6/CrimsonMoon/\", \"icon\": \"https://ccdn.thunderstore.io/live/repository/icons/skytech6-CrimsonMoon-1.0.4.png\", \"downloads\": 6614, \"categories\": \"Oakveil Update, 1.0 Update, Server, Mods\"}",
+      "pending": "{\"key\": \"skytech6-CrimsonMoon\", \"name\": \"CrimsonMoon\", \"owner\": \"skytech6\", \"version\": \"1.0.4\", \"created\": 1794091874.911258, \"website\": \"https://discord.gg/xzd5U5cNyD\", \"description\": \"A sacrificial alter to praise the moon! Honor it in return for a blood moon!\", \"url\": \"https://thunderstore.io/c/v-rising/p/skytech6/CrimsonMoon/\", \"icon\": \"https://ccdn.thunderstore.io/live/repository/icons/skytech6-CrimsonMoon-1.0.4.png\", \"downloads\": 6615, \"categories\": \"Oakveil Update, 1.0 Update, Server, Mods\"}",
       "version": "1.0.4"
     },
     {
@@ -2011,7 +2011,7 @@
       "key": "skytech6-VAMP",
       "last_sent": null,
       "newest": 1794083118.843231,
-      "pending": "{\"key\": \"skytech6-VAMP\", \"name\": \"VAMP\", \"owner\": \"skytech6\", \"version\": \"2.0.0\", \"created\": 1794083118.843231, \"website\": \"https://vrising.wiki/\", \"description\": \"V Rising API Modding Platform\", \"url\": \"https://thunderstore.io/c/v-rising/p/skytech6/VAMP/\", \"icon\": \"https://ccdn.thunderstore.io/live/repository/icons/skytech6-VAMP-2.0.0.png\", \"downloads\": 18906, \"categories\": \"Oakveil Update, Server, Mods\"}",
+      "pending": "{\"key\": \"skytech6-VAMP\", \"name\": \"VAMP\", \"owner\": \"skytech6\", \"version\": \"2.0.0\", \"created\": 1794083118.843231, \"website\": \"https://vrising.wiki/\", \"description\": \"V Rising API Modding Platform\", \"url\": \"https://thunderstore.io/c/v-rising/p/skytech6/VAMP/\", \"icon\": \"https://ccdn.thunderstore.io/live/repository/icons/skytech6-VAMP-2.0.0.png\", \"downloads\": 18907, \"categories\": \"Oakveil Update, Server, Mods\"}",
       "version": "2.0.0"
     },
     {
